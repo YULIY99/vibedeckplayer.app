@@ -57,7 +57,7 @@ Free offline music player and speed changer for iOS and Android. Plays MP3, AAC,
 
 **Q: How does access to VibeDeck Player work?**
 
-A: VibeDeck Player is available on iOS and Android with no ads and no account required. VibeDeck PRO unlocks the full sound toolkit (pitch, tempo, waveform scrubbing, 3-band DJ EQ and 8-band equalizer, filter, limiter, VibeMod, TONE, AURA, Studio, Stems and Sampler) via a subscription or one-time Lifetime access inside the app.
+A: VibeDeck Player is free to download on iOS and Android for offline playback and waveform scrubbing, with no ads and no account required. VibeDeck PRO unlocks the full sound toolkit (pitch, tempo, 3-band DJ EQ and 8-band equalizer, filter, limiter, VibeMod, TONE, AURA, Studio, Stems and Sampler) via optional PRO plans or one-time Lifetime access inside the app.
 
 **Q: Which audio formats does VibeDeck Player play?**
 
@@ -81,7 +81,7 @@ A: Open the track in VibeDeck Player and drag the Pitch / Filter slider on the m
 
 **Q: What is the best ad-free offline music player?**
 
-A: It depends on what you need. If you want an offline music player with no ads that also changes pitch and tempo, runs on both iOS and Android, and offers a subscription or one-time Lifetime access inside the app, VibeDeck Player is built for exactly that.
+A: It depends on what you need. If you want a free offline music player with no ads that also changes pitch and tempo, runs on both iOS and Android, and offers optional PRO or one-time Lifetime access inside the app, VibeDeck Player is built for exactly that.
 
 **Q: Is VibeDeck Player available for iPhone and Android?**
 
