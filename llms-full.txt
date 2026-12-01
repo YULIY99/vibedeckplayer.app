@@ -53,7 +53,7 @@
 URL: https://vibedeckplayer.app/
 Language: en
 
-Offline music player and speed changer for iOS and Android. Plays MP3, AAC, M4A, WAV, AIFF and FLAC with EQ, pitch and tempo. No ads, no account.
+Free offline music player and speed changer for iOS and Android. Plays MP3, AAC, M4A, WAV, AIFF and FLAC with EQ, pitch and tempo. No ads, no account.
 
 **Q: How does access to VibeDeck Player work?**
 
@@ -181,7 +181,7 @@ A: Yes. Alongside ±8 st Pitch on the main player, VibeDeck Studio and Stems inc
 URL: https://vibedeckplayer.app/flac-player-android/
 Language: en
 
-Play lossless FLAC on Android offline with EQ, pitch and tempo control. Also WAV and MP3. No ads, no account. Available on Google Play.
+Play lossless FLAC on Android offline with EQ, pitch and tempo control. Also WAV and MP3. No ads, no account. Free on Google Play.
 
 **Q: Can Android play FLAC files?**
 
@@ -208,7 +208,7 @@ A: VibeDeck Player is available on iOS and Android with no ads and no account re
 URL: https://vibedeckplayer.app/flac-player-iphone/
 Language: en
 
-Play lossless FLAC files offline on iPhone and iPad with EQ, pitch and tempo control. No ads, no account, no tracking. Available on the App Store.
+Play lossless FLAC files offline on iPhone and iPad with EQ, pitch and tempo control. No ads, no account, no tracking. Download VibeDeck free.
 
 **Q: Can iPhone play FLAC files?**
 
@@ -235,7 +235,7 @@ A: VibeDeck Player is available on iOS and Android with no ads and no account re
 URL: https://vibedeckplayer.app/mp3-player-no-ads/
 Language: en
 
-An MP3 player with no ads, no account and no tracking. Play your MP3 files offline on iOS and Android with EQ, pitch and tempo control.
+An MP3 player with no ads, no account and no tracking. Play your MP3 files offline on iOS and Android with EQ, pitch and tempo. Download VibeDeck free.
 
 **Q: Is there really no ads in VibeDeck Player?**
 
@@ -262,7 +262,7 @@ A: VibeDeck Player is available on iOS and Android with no ads and no account re
 URL: https://vibedeckplayer.app/music-player-pitch-tempo/
 Language: en
 
-Shift a song’s key by ±8 st and change its tempo independently, offline on iOS and Android. Built for singers, musicians, dancers and DJs.
+Shift a song’s key by ±8 st and change its tempo independently, offline on iOS and Android. For singers, musicians, dancers and DJs. Free download.
 
 **Q: Can I change the key of a song with VibeDeck Player?**
 
@@ -293,7 +293,7 @@ A: Yes. Alongside ±8 st Pitch on the main player, VibeDeck Studio and Stems inc
 URL: https://vibedeckplayer.app/offline-music-player-android/
 Language: en
 
-Play MP3, FLAC and WAV on Android with no internet, no ads and no account. EQ, pitch and tempo control. Available on Google Play.
+Play MP3, FLAC and WAV on Android with no internet, no ads and no account. EQ, pitch and tempo control. Free download on Google Play.
 
 **Q: What is the best offline music player for Android?**
 
@@ -320,7 +320,7 @@ A: VibeDeck Player is available on iOS and Android with no ads and no account re
 URL: https://vibedeckplayer.app/offline-music-player-iphone/
 Language: en
 
-Your whole music library offline on iPhone and iPad: MP3, FLAC and WAV. No WiFi, no streaming, no ads. EQ, pitch and tempo control.
+Your whole music library offline on iPhone and iPad: MP3, FLAC and WAV. No WiFi, no streaming, no ads. EQ, pitch and tempo. Download free.
 
 **Q: What is the best offline music player for iPhone?**
 
@@ -718,7 +718,7 @@ A: Yes. VibeDeck Player is on Google Play and plays WAV, FLAC and MP3 offline.
 URL: https://vibedeckplayer.app/google-drive-music-player-android/
 Language: en
 
-Listen to MP3, FLAC and WAV files from Google Drive on Android without internet: download them once, import into VibeDeck Player and play offline. No ads.
+Listen to MP3, FLAC and WAV files from Google Drive on Android without internet: download them once, import into VibeDeck Player and play offline. Free, no ads.
 
 **Q: Can I play music from Google Drive offline?**
 
@@ -990,7 +990,7 @@ A: VibeDeck Player is available on iOS and Android with no ads. Equalizer, limit
 URL: https://vibedeckplayer.app/de/
 Language: de
 
-Spiele MP3, AAC, M4A, WAV, AIFF und FLAC ohne Internet auf iOS und Android. Keine Werbung, kein Konto. Tonart (±8 st), Tempo und EQ.
+Spiele MP3, AAC, M4A, WAV, AIFF und FLAC ohne Internet auf iOS und Android. Keine Werbung, kein Konto. Tonart (±8 st), Tempo und EQ. Kostenlos.
 
 **Q: Funktioniert die App ohne Internet?**
 
@@ -1094,12 +1094,12 @@ A: Ja. VibeDeck Player gibt es bei Google Play; er spielt MP3, AAC, M4A, WAV, AI
 
 A: VibeDeck Player ist für iOS und Android ohne Werbung und ohne Konto verfügbar. VibeDeck PRO schaltet alle Sound-Werkzeuge frei (Tonhöhe, Tempo, Wellenform-Spulen, 3-Band-DJ-EQ und 8-Band-Equalizer, Filter, Limiter, VibeMod, TONE, AURA, Studio, Stems und Sampler) per Abo oder einmaligem Lifetime-Zugang direkt in der App.
 
-## MP3-Player ohne Werbung und offline | VibeDeck
+## MP3-Player ohne Werbung, offline und kostenlos | VibeDeck
 
 URL: https://vibedeckplayer.app/de/mp3-player-ohne-werbung/
 Language: de
 
-Offline-MP3-Player ohne Werbung, ohne Konto und ohne Tracking für iOS und Android. Deine Dateien ohne Internet, mit Equalizer, Tonart und Tempo.
+Kostenloser MP3-Player ohne Werbung, ohne Konto und ohne Tracking für iOS und Android. Deine Dateien ohne Internet, mit Equalizer, Tonart und Tempo.
 
 **Q: Gibt es wirklich keine Werbung?**
 
@@ -1339,7 +1339,7 @@ A: VibeDeck Player ist für iOS und Android ohne Werbung verfügbar. Equalizer, 
 URL: https://vibedeckplayer.app/fr/
 Language: fr
 
-Écoutez MP3, AAC, M4A, WAV, AIFF et FLAC sans internet sur iOS et Android. Sans pub ni compte. Tonalité (±8 st), tempo et égaliseur.
+Écoutez MP3, AAC, M4A, WAV, AIFF et FLAC sans internet sur iOS et Android. Sans pub ni compte. Tonalité (±8 st), tempo et égaliseur. Gratuit.
 
 **Q: Ça fonctionne sans connexion internet ?**
 
@@ -1443,12 +1443,12 @@ A: Oui. VibeDeck Player est sur Google Play et lit les MP3, AAC, M4A, WAV, AIFF 
 
 A: VibeDeck Player est disponible sur iOS et Android sans publicité. L’égaliseur, le limiteur, la hauteur, le tempo, Studio, Stems, Sampler et les autres outils sonores font partie de VibeDeck PRO, accessible par abonnement ou accès Lifetime en paiement unique dans l’application.
 
-## Lecteur MP3 sans pub et hors ligne | VibeDeck
+## Lecteur MP3 sans pub, hors ligne et gratuit | VibeDeck
 
 URL: https://vibedeckplayer.app/fr/lecteur-mp3-sans-pub/
 Language: fr
 
-Lecteur MP3 hors ligne sans pub, sans compte et sans pistage pour iOS et Android. Vos fichiers sans internet, avec égaliseur, tonalité et tempo.
+Lecteur MP3 gratuit sans pub, sans compte et sans pistage pour iOS et Android. Vos fichiers sans internet, avec égaliseur, tonalité et tempo.
 
 **Q: Il n’y a vraiment aucune pub ?**
 
@@ -1688,7 +1688,7 @@ A: VibeDeck Player est disponible sur iOS et Android sans publicité. L’égali
 URL: https://vibedeckplayer.app/it/
 Language: it
 
-Ascolta MP3, AAC, M4A, WAV, AIFF e FLAC offline su iOS e Android, senza pubblicità o account. Pitch, tempo ed EQ con VibeDeck PRO.
+Ascolta MP3, AAC, M4A, WAV, AIFF e FLAC offline su iOS e Android, senza pubblicità o account. Pitch, tempo ed EQ con VibeDeck PRO. Download gratuito.
 
 **Q: Funziona senza connessione internet?**
 
@@ -1731,7 +1731,7 @@ A: Il motore audio completo: pitch e filtro, EQ DJ a 3 bande o equalizzatore a 8
 URL: https://vibedeckplayer.app/it/cambiare-tonalita/
 Language: it
 
-Trasponi i brani fino a ±8 st senza cambiare il tempo. Per cantare ed esercitarti su iOS e Android. Controllo pitch incluso in VibeDeck PRO.
+Trasponi i brani fino a ±8 st senza cambiare il tempo. Per cantare ed esercitarti su iOS e Android. Pitch con VibeDeck PRO; download gratuito.
 
 **Q: Posso cambiare la tonalità di una canzone su iPhone?**
 
@@ -1792,12 +1792,12 @@ A: Sì. VibeDeck Player è disponibile su Google Play e riproduce MP3, AAC, M4A,
 
 A: VibeDeck Player è disponibile su iOS e Android senza pubblicità. Equalizzatore, limiter, tonalità, tempo, Studio, Stems, Sampler e gli altri strumenti audio fanno parte di VibeDeck PRO, disponibile tramite abbonamento o accesso Lifetime con pagamento unico all’interno dell’app.
 
-## Lettore MP3 offline e senza pubblicità | VibeDeck
+## Lettore MP3 gratuito, offline e senza pubblicità | VibeDeck
 
 URL: https://vibedeckplayer.app/it/lettore-mp3-senza-pub/
 Language: it
 
-Lettore MP3 offline senza pubblicità, account o tracciamento per iOS e Android. Riproduzione locale; equalizzatore, pitch e tempo con PRO.
+Lettore MP3 gratuito senza pubblicità, account o tracciamento per iOS e Android. Riproduzione offline; equalizzatore, pitch e tempo con PRO.
 
 **Q: Non ci sono davvero pubblicità?**
 
@@ -2037,7 +2037,7 @@ A: VibeDeck Player è disponibile su iOS e Android senza pubblicità. Equalizzat
 URL: https://vibedeckplayer.app/es/
 Language: es
 
-Reproduce MP3, AAC, M4A, WAV, AIFF y FLAC sin internet en iOS y Android. Sin anuncios ni cuenta. Cambia el tono (±8 st), el tempo y el ecualizador.
+Reproduce MP3, AAC, M4A, WAV, AIFF y FLAC sin internet en iOS y Android. Sin anuncios ni cuenta. Cambia el tono (±8 st), el tempo y el ecualizador. Gratis.
 
 **Q: ¿Funciona sin conexión a internet?**
 
@@ -2111,7 +2111,7 @@ A: VibeDeck Player está disponible en iOS y Android sin anuncios. El ecualizado
 URL: https://vibedeckplayer.app/es/reproductor-mp3-sin-anuncios/
 Language: es
 
-Reproductor MP3 sin conexión, sin anuncios, sin cuenta y sin rastreo para iOS y Android. Tus archivos sin internet, con ecualizador, tono y tempo.
+Reproductor MP3 gratis, sin anuncios, sin cuenta y sin rastreo para iOS y Android. Tus archivos sin internet, con ecualizador, tono y tempo.
 
 **Q: ¿De verdad no tiene anuncios?**
 
@@ -2351,7 +2351,7 @@ A: VibeDeck Player está disponible en iOS y Android sin anuncios. El ecualizado
 URL: https://vibedeckplayer.app/pt-br/
 Language: pt-BR
 
-Ouça MP3, AAC, M4A, WAV, AIFF e FLAC sem internet no iOS e no Android. Sem anúncios e sem conta. Mude o tom (±8 st), a velocidade e o equalizador.
+Ouça MP3, AAC, M4A, WAV, AIFF e FLAC sem internet no iOS e no Android. Sem anúncios e sem conta. Mude o tom (±8 st), a velocidade e o equalizador. Grátis.
 
 **Q: Funciona sem internet?**
 
@@ -2394,7 +2394,7 @@ A: Todo o motor de som: tom e filtro, EQ DJ de 3 bandas ou equalizador de 8 band
 URL: https://vibedeckplayer.app/pt-br/player-offline-android/
 Language: pt-BR
 
-Ouça MP3, AAC, M4A, WAV, AIFF e FLAC sem internet no Android. Sem anúncios, sem conta e sem rastreamento. Equalizador, tom e andamento no Google Play.
+Ouça MP3, AAC, M4A, WAV, AIFF e FLAC sem internet no Android. Sem anúncios, sem conta e sem rastreamento. Equalizador, tom e andamento. Download grátis no Google Play.
 
 **Q: Qual é um bom player de música offline para Android?**
 
@@ -2657,7 +2657,7 @@ A: O VibeDeck Player está disponível para iOS e Android sem anúncios. Equaliz
 URL: https://vibedeckplayer.app/ja/
 Language: ja
 
-iOS・Androidで手持ちの音楽ファイルをオフライン再生。MP3・AAC・M4A・WAV・AIFF・FLAC対応、広告なし・アカウント不要。キー変更（±8 st）、テンポ、EQ、リミッター搭載。
+iOS・Androidで手持ちの音楽ファイルをオフライン再生。MP3・AAC・M4A・WAV・AIFF・FLAC対応、広告なし・アカウント不要。キー変更（±8 st）、テンポ、EQ、リミッター搭載。無料ダウンロード。
 
 **Q: iPhoneでFLACは再生できますか？**
 
@@ -2700,7 +2700,7 @@ A: ピッチとフィルター、3バンドDJ EQまたは8バンドイコライ�
 URL: https://vibedeckplayer.app/ja/key-henkou-app/
 Language: ja
 
-カラオケ練習や耳コピに。VibeDeck Playerなら手持ちの曲のキーを±8 stの範囲で変更でき、テンポは独立して調整できます。オフライン・広告なし。iPhone・Android対応。
+カラオケ練習や耳コピに。VibeDeck Playerなら手持ちの曲のキーを±8 stの範囲で変更でき、テンポは独立して調整できます。オフライン・広告なし。iPhone・Android対応。無料ダウンロード。
 
 **Q: iPhoneで曲のキーは変えられますか？**
 
@@ -2979,7 +2979,7 @@ A: VibeDeck PlayerはiOSとAndroidで広告なしで使えます。イコライ�
 URL: https://vibedeckplayer.app/ru/
 Language: ru
 
-Слушайте MP3, AAC, M4A, WAV, AIFF и FLAC без интернета на iOS и Android. Без рекламы и аккаунта. Тональность (±8 полутонов), темп и эквалайзер.
+Слушайте MP3, AAC, M4A, WAV, AIFF и FLAC без интернета на iOS и Android. Без рекламы и аккаунта. Тональность (±8 полутонов), темп и эквалайзер. Бесплатно.
 
 **Q: Работает без интернета?**
 
@@ -3083,12 +3083,12 @@ A: Да. VibeDeck Player есть в Google Play и играет MP3, AAC, M4A, 
 
 A: VibeDeck Player доступен на iOS и Android без рекламы. Эквалайзер, лимитер, тональность, темп, Studio, Stems, Sampler и другие инструменты звука входят в VibeDeck PRO, который доступен по подписке или с разовым Lifetime-доступом внутри приложения.
 
-## MP3-плеер без рекламы и интернета | VibeDeck
+## Бесплатный MP3-плеер без рекламы и интернета | VibeDeck
 
 URL: https://vibedeckplayer.app/ru/mp3-pleer-bez-reklamy/
 Language: ru
 
-Офлайн MP3-плеер без рекламы, аккаунта и слежки для iOS и Android. Ваши файлы без интернета, с эквалайзером, тональностью и темпом.
+Бесплатный MP3-плеер без рекламы, аккаунта и слежки для iOS и Android. Ваши файлы без интернета, с эквалайзером, тональностью и темпом.
 
 **Q: Рекламы правда совсем нет?**
 
@@ -3328,7 +3328,7 @@ A: VibeDeck Player доступен на iOS и Android без рекламы. �
 URL: https://vibedeckplayer.app/ko/
 Language: ko
 
-iOS와 Android에서 MP3, AAC, M4A, WAV, AIFF, FLAC를 인터넷 없이 재생하세요. 광고와 계정 없이 키(±8 반음), 템포, 이퀄라이저를 조절할 수 있습니다.
+iOS와 Android에서 MP3, AAC, M4A, WAV, AIFF, FLAC를 인터넷 없이 재생하세요. 광고와 계정 없이 키(±8 반음), 템포, 이퀄라이저를 조절할 수 있습니다. 무료.
 
 **Q: 인터넷 없이도 되나요?**
 
@@ -3432,12 +3432,12 @@ A: 네. VibeDeck Player는 Google Play에 있으며 MP3, AAC, M4A, WAV, AIFF, FL
 
 A: VibeDeck Player는 iOS와 Android에서 광고 없이 이용할 수 있습니다. 이퀄라이저, 리미터, 피치, 템포, Studio, Stems, Sampler 등의 사운드 도구는 VibeDeck PRO 기능이며, 앱 내에서 구독 또는 일회성 Lifetime 이용권으로 이용할 수 있습니다.
 
-## 광고 없는 오프라인 MP3 플레이어 | VibeDeck
+## 광고 없는 무료 오프라인 MP3 플레이어 | VibeDeck
 
 URL: https://vibedeckplayer.app/ko/mp3-player/
 Language: ko
 
-iOS와 Android용 오프라인 MP3 플레이어. 광고, 계정, 추적 없이 내 파일을 인터넷 없이 재생하고 이퀄라이저, 키, 템포를 조절하세요.
+iOS와 Android용 무료 MP3 플레이어. 광고, 계정, 추적 없이 내 파일을 인터넷 없이 재생하고 이퀄라이저, 키, 템포를 조절하세요.
 
 **Q: 정말 광고가 하나도 없나요?**
 
@@ -3677,7 +3677,7 @@ A: VibeDeck Player는 iOS와 Android에서 광고 없이 이용할 수 있습니
 URL: https://vibedeckplayer.app/tr/
 Language: tr
 
-iOS ve Android’de MP3, AAC, M4A, WAV, AIFF ve FLAC’ı internetsiz dinle. Reklam ve hesap yok. Ton (±8 yarım ton), tempo ve ekolayzer.
+iOS ve Android’de MP3, AAC, M4A, WAV, AIFF ve FLAC’ı internetsiz dinle. Reklam ve hesap yok. Ton (±8 yarım ton), tempo ve ekolayzer. Ücretsiz.
 
 **Q: İnternet olmadan çalışır mı?**
 
@@ -3781,12 +3781,12 @@ A: Evet. VibeDeck Player Google Play’de ve MP3, AAC, M4A, WAV, AIFF ve FLAC’
 
 A: VibeDeck Player, iOS ve Android için reklamsız olarak kullanılabilir. Ekolayzer, limiter, perde, tempo, Studio, Stems, Sampler ve diğer ses araçları VibeDeck PRO’ya dahildir; uygulama içi abonelik veya tek seferlik Lifetime erişimiyle kullanılabilir.
 
-## Çevrimdışı ve reklamsız MP3 çalar | VibeDeck
+## Ücretsiz, çevrimdışı ve reklamsız MP3 çalar | VibeDeck
 
 URL: https://vibedeckplayer.app/tr/reklamsiz-mp3-calar/
 Language: tr
 
-iOS ve Android için reklamsız, hesapsız ve takipsiz çevrimdışı MP3 çalar. Dosyaların internetsiz; ekolayzer, ton ve tempo ayarıyla.
+iOS ve Android için reklamsız, hesapsız ve takipsiz ücretsiz MP3 çalar. Dosyaların internetsiz; ekolayzer, ton ve tempo ayarıyla.
 
 **Q: Gerçekten hiç reklam yok mu?**
 
@@ -4026,7 +4026,7 @@ A: VibeDeck Player, iOS ve Android için reklamsız olarak kullanılabilir. Ekol
 URL: https://vibedeckplayer.app/id/
 Language: id
 
-Putar MP3, AAC, M4A, WAV, AIFF, dan FLAC tanpa internet di iOS dan Android. Tanpa iklan dan akun. Nada (±8 semitone), tempo, dan equalizer.
+Putar MP3, AAC, M4A, WAV, AIFF, dan FLAC tanpa internet di iOS dan Android. Tanpa iklan dan akun. Nada (±8 semitone), tempo, dan equalizer. Gratis.
 
 **Q: Apakah bisa dipakai tanpa internet?**
 
@@ -4130,12 +4130,12 @@ A: Bisa. VibeDeck Player ada di Google Play dan memutar MP3, AAC, M4A, WAV, AIFF
 
 A: VibeDeck Player tersedia di iOS dan Android tanpa iklan. Equalizer, limiter, nada, tempo, Studio, Stems, Sampler, dan alat suara lainnya merupakan bagian dari VibeDeck PRO yang tersedia melalui langganan atau akses Lifetime sekali bayar di dalam aplikasi.
 
-## Pemutar MP3 offline tanpa iklan | VibeDeck
+## Pemutar MP3 gratis, offline, tanpa iklan | VibeDeck
 
 URL: https://vibedeckplayer.app/id/pemutar-mp3-tanpa-iklan/
 Language: id
 
-Pemutar MP3 offline tanpa iklan, akun, dan pelacakan untuk iOS dan Android. File kamu tanpa internet, dengan equalizer, nada, dan tempo.
+Pemutar MP3 gratis tanpa iklan, akun, dan pelacakan untuk iOS dan Android. File kamu tanpa internet, dengan equalizer, nada, dan tempo.
 
 **Q: Benar-benar tidak ada iklan?**
 
@@ -4375,7 +4375,7 @@ A: VibeDeck Player tersedia di iOS dan Android tanpa iklan. Equalizer, limiter, 
 URL: https://vibedeckplayer.app/pl/
 Language: pl
 
-Słuchaj MP3, AAC, M4A, WAV, AIFF i FLAC bez internetu na iOS i Androidzie. Bez reklam i konta. Tonacja (±8 półtonów), tempo i korektor.
+Słuchaj MP3, AAC, M4A, WAV, AIFF i FLAC bez internetu na iOS i Androidzie. Bez reklam i konta. Tonacja (±8 półtonów), tempo i korektor. Za darmo.
 
 **Q: Czy działa bez internetu?**
 
@@ -4479,12 +4479,12 @@ A: Tak. VibeDeck Player jest w Google Play i odtwarza MP3, AAC, M4A, WAV, AIFF i
 
 A: VibeDeck Player jest dostępny na iOS i Androida bez reklam. Equalizer, limiter, wysokość dźwięku, tempo, Studio, Stems, Sampler i inne narzędzia dźwięku wchodzą w skład VibeDeck PRO, dostępnego w ramach subskrypcji lub jednorazowego dostępu Lifetime w aplikacji.
 
-## Odtwarzacz MP3 offline bez reklam | VibeDeck
+## Darmowy odtwarzacz MP3 offline bez reklam | VibeDeck
 
 URL: https://vibedeckplayer.app/pl/odtwarzacz-mp3-bez-reklam/
 Language: pl
 
-Odtwarzacz MP3 offline bez reklam, konta i śledzenia na iOS i Androida. Twoje pliki bez internetu, z korektorem, tonacją i tempem.
+Darmowy odtwarzacz MP3 bez reklam, konta i śledzenia na iOS i Androida. Twoje pliki bez internetu, z korektorem, tonacją i tempem.
 
 **Q: Naprawdę nie ma żadnych reklam?**
 
@@ -4724,7 +4724,7 @@ A: VibeDeck Player jest dostępny na iOS i Androida bez reklam. Equalizer, limit
 URL: https://vibedeckplayer.app/nl/
 Language: nl
 
-Speel MP3, AAC, M4A, WAV, AIFF en FLAC af zonder internet op iOS en Android. Geen advertenties, geen account. Toonhoogte (±8 halve tonen), tempo en equalizer.
+Speel MP3, AAC, M4A, WAV, AIFF en FLAC af zonder internet op iOS en Android. Geen advertenties, geen account. Toonhoogte (±8 halve tonen), tempo en equalizer. Gratis.
 
 **Q: Werkt het zonder internetverbinding?**
 
@@ -4828,12 +4828,12 @@ A: Ja. VibeDeck Player staat in Google Play en speelt MP3, AAC, M4A, WAV, AIFF e
 
 A: VibeDeck Player is beschikbaar op iOS en Android zonder advertenties. Equalizer, limiter, toonhoogte, tempo, Studio, Stems, Sampler en andere geluidstools horen bij VibeDeck PRO en zijn beschikbaar via een abonnement of eenmalige Lifetime-toegang in de app.
 
-## Offline MP3-speler zonder advertenties | VibeDeck
+## Gratis MP3-speler, offline en zonder ads | VibeDeck
 
 URL: https://vibedeckplayer.app/nl/mp3-speler-zonder-advertenties/
 Language: nl
 
-Offline MP3-speler zonder advertenties, account of tracking voor iOS en Android. Je bestanden zonder internet, met equalizer, toonhoogte en tempo.
+Gratis MP3-speler zonder advertenties, account of tracking voor iOS en Android. Je bestanden zonder internet, met equalizer, toonhoogte en tempo.
 
 **Q: Echt helemaal geen advertenties?**
 
@@ -5073,7 +5073,7 @@ A: VibeDeck Player is beschikbaar op iOS en Android zonder advertenties. Equaliz
 URL: https://vibedeckplayer.app/vi/
 Language: vi
 
-Nghe MP3, AAC, M4A, WAV, AIFF và FLAC không cần internet trên iOS và Android. Không quảng cáo, không tài khoản. Tone (±8 nửa cung), tempo và equalizer.
+Nghe MP3, AAC, M4A, WAV, AIFF và FLAC không cần internet trên iOS và Android. Không quảng cáo, không tài khoản. Tone (±8 nửa cung), tempo và equalizer. Miễn phí.
 
 **Q: Có dùng được khi không có internet không?**
 
@@ -5177,12 +5177,12 @@ A: Có. VibeDeck Player có trên Google Play và phát MP3, AAC, M4A, WAV, AIFF
 
 A: VibeDeck Player có mặt trên iOS và Android và không có quảng cáo. Equalizer, limiter, cao độ, tempo, Studio, Stems, Sampler và các công cụ âm thanh khác thuộc VibeDeck PRO, có sẵn qua gói đăng ký hoặc quyền truy cập Lifetime trả một lần trong ứng dụng.
 
-## Trình phát MP3 offline, không quảng cáo | VibeDeck
+## Trình phát MP3 miễn phí, offline, không quảng cáo | VibeDeck
 
 URL: https://vibedeckplayer.app/vi/trinh-phat-mp3-khong-quang-cao/
 Language: vi
 
-Trình phát MP3 offline không quảng cáo, không tài khoản, không theo dõi cho iOS và Android. File của bạn không cần internet, có equalizer, tone và tempo.
+Trình phát MP3 miễn phí không quảng cáo, không tài khoản, không theo dõi cho iOS và Android. File của bạn không cần internet, có equalizer, tone và tempo.
 
 **Q: Thật sự không có quảng cáo nào?**
 
@@ -5422,7 +5422,7 @@ A: VibeDeck Player có mặt trên iOS và Android và không có quảng cáo. 
 URL: https://vibedeckplayer.app/zh-hant/
 Language: zh-Hant
 
-在 iOS 與 Android 上不用網路播放 MP3、AAC、M4A、WAV、AIFF 和 FLAC。無廣告、免帳號。支援音調（±8 個半音）、速度和等化器。
+在 iOS 與 Android 上不用網路播放 MP3、AAC、M4A、WAV、AIFF 和 FLAC。無廣告、免帳號。支援音調（±8 個半音）、速度和等化器。免費。
 
 **Q: 沒有網路也能用嗎？**
 
@@ -5526,12 +5526,12 @@ A: 可以。VibeDeck Player 已在 Google Play 上架，能離線播放 MP3、AA
 
 A: VibeDeck Player 支援 iOS 與 Android 且無廣告。等化器、限幅器、音高、速度、Studio、Stems、Sampler 等聲音工具屬於 VibeDeck PRO，可在 App 內透過訂閱或一次性購買 Lifetime 權限解鎖。
 
-## 離線無廣告 MP3 播放器 | VibeDeck
+## 免費離線無廣告 MP3 播放器 | VibeDeck
 
 URL: https://vibedeckplayer.app/zh-hant/mp3-player/
 Language: zh-Hant
 
-適用於 iOS 與 Android 的離線 MP3 播放器，無廣告、免帳號、不追蹤。不用網路播放你的檔案，還能調整等化器、音調和速度。
+適用於 iOS 與 Android 的免費 MP3 播放器，無廣告、免帳號、不追蹤。不用網路播放你的檔案，還能調整等化器、音調和速度。
 
 **Q: 真的完全沒有廣告嗎？**
 
@@ -5771,7 +5771,7 @@ A: VibeDeck Player 支援 iOS 與 Android 且無廣告。等化器、限幅器�
 URL: https://vibedeckplayer.app/zh-hans/
 Language: zh-Hans
 
-在 iOS 和 Android 上不用网络播放 MP3、AAC、M4A、WAV、AIFF 和 FLAC。无广告、免账号。支持音调（±8 个半音）、速度和均衡器。
+在 iOS 和 Android 上不用网络播放 MP3、AAC、M4A、WAV、AIFF 和 FLAC。无广告、免账号。支持音调（±8 个半音）、速度和均衡器。免费。
 
 **Q: 没有网络也能用吗？**
 
@@ -5875,12 +5875,12 @@ A: 可以。VibeDeck Player 已在 Google Play 上架，能离线播放 MP3、AA
 
 A: VibeDeck Player 支持 iOS 和 Android 且无广告。均衡器、限幅器、音高、速度、Studio、Stems、Sampler 等声音工具属于 VibeDeck PRO，可在应用内通过订阅或一次性购买 Lifetime 权限解锁。
 
-## 离线无广告 MP3 播放器 | VibeDeck
+## 免费离线无广告 MP3 播放器 | VibeDeck
 
 URL: https://vibedeckplayer.app/zh-hans/mp3-player/
 Language: zh-Hans
 
-适用于 iOS 和 Android 的离线 MP3 播放器，无广告、免账号、不追踪。不用网络播放你的文件，还能调整均衡器、音调和速度。
+适用于 iOS 和 Android 的免费 MP3 播放器，无广告、免账号、不追踪。不用网络播放你的文件，还能调整均衡器、音调和速度。
 
 **Q: 真的完全没有广告吗？**
 
@@ -6120,7 +6120,7 @@ A: VibeDeck Player 支持 iOS 和 Android 且无广告。均衡器、限幅器�
 URL: https://vibedeckplayer.app/th/
 Language: th
 
-ฟัง MP3, AAC, M4A, WAV, AIFF และ FLAC โดยไม่ต้องใช้เน็ตบน iOS และ Android ไม่มีโฆษณา ไม่ต้องมีบัญชี ปรับคีย์ (±8 เซมิโทน) เทมโป และอีควอไลเซอร์ได้
+ฟัง MP3, AAC, M4A, WAV, AIFF และ FLAC โดยไม่ต้องใช้เน็ตบน iOS และ Android ไม่มีโฆษณา ไม่ต้องมีบัญชี ปรับคีย์ (±8 เซมิโทน) เทมโป และอีควอไลเซอร์ได้ ดาวน์โหลดฟรี
 
 **Q: ใช้ได้โดยไม่ต่ออินเทอร์เน็ตไหม**
 
@@ -6224,12 +6224,12 @@ A: ได้ VibeDeck Player มีใน Google Play และเล่น MP3,
 
 A: VibeDeck Player พร้อมใช้งานบน iOS และ Android โดยไม่มีโฆษณา อีควอไลเซอร์ ลิมิตเตอร์ ระดับเสียง เทมโป Studio, Stems, Sampler และเครื่องมือเสียงอื่น ๆ อยู่ใน VibeDeck PRO ซึ่งเลือกใช้งานได้ทั้งแบบสมัครสมาชิกหรือสิทธิ์ Lifetime แบบซื้อครั้งเดียวภายในแอป
 
-## เครื่องเล่น MP3 ไม่มีโฆษณา ใช้ออฟไลน์ | VibeDeck
+## เครื่องเล่น MP3 ฟรี ไม่มีโฆษณา ใช้ออฟไลน์ | VibeDeck
 
 URL: https://vibedeckplayer.app/th/mp3-player-mai-mi-khotsana/
 Language: th
 
-เครื่องเล่น MP3 ออฟไลน์ ไม่มีโฆษณา ไม่ต้องมีบัญชี ไม่มีการติดตาม สำหรับ iOS และ Android ฟังไฟล์ของคุณโดยไม่ต้องใช้เน็ต พร้อมอีควอไลเซอร์ คีย์ และเทมโป
+เครื่องเล่น MP3 ฟรี ไม่มีโฆษณา ไม่ต้องมีบัญชี ไม่มีการติดตาม สำหรับ iOS และ Android ฟังไฟล์ของคุณโดยไม่ต้องใช้เน็ต พร้อมอีควอไลเซอร์ คีย์ และเทมโป
 
 **Q: ไม่มีโฆษณาจริง ๆ เหรอ**
 
@@ -6469,7 +6469,7 @@ A: VibeDeck Player พร้อมใช้งานบน iOS และ Android
 URL: https://vibedeckplayer.app/uk/
 Language: uk
 
-Слухайте MP3, AAC, M4A, WAV, AIFF і FLAC без інтернету на iOS та Android. Без реклами й акаунта. Тональність (±8 півтонів), темп і еквалайзер.
+Слухайте MP3, AAC, M4A, WAV, AIFF і FLAC без інтернету на iOS та Android. Без реклами й акаунта. Тональність (±8 півтонів), темп і еквалайзер. Безкоштовно.
 
 **Q: Працює без інтернету?**
 
