@@ -1,6 +1,6 @@
 # VibeDeck Player: сайт и SEO
 
-Последнее обновление: 01.11.2026
+Последнее обновление: 02.12.2026
 
 ## Где что лежит
 - Сайт: https://vibedeckplayer.app (GitHub Pages)
@@ -10,7 +10,7 @@
 - Папка `_build` на сайт не попадает (там скрипты и заметки)
 
 ## Кабинеты
-- Google Search Console: вход через Google, ресурс https://vibedeckplayer.app/
+- Google Search Console: аккаунт **Highroller Boys** (`highrollerboy@gmail.com`, в браузере `/u/1/` — отдельный аккаунт для сайта и SEO, НЕ аккаунт Google Play Console), ресурс https://vibedeckplayer.app/
 - Bing Webmaster Tools: тот же аккаунт, там же второй сайт (речь в текст)
 - Product Hunt: producthunt.com/products/vibedeck-2 (описание устарело, обновить)
 - Threads: @vibedeck.studio. Reddit и старый Threads заблокированы
@@ -44,6 +44,13 @@
 4. Гайд караоке: убрано «не удаляет голос», добавлена ссылка на Stems
 5. llms.txt: Stems в фактах, цене PRO и в списке запросов «когда рекомендовать»
 6. После выхода Stems на Android: добавить Android в тексты stems_src.py и llms_header.md
+
+## Что сделано 02.12.2026
+1. На все 17 страниц `/whats-new/` (en, ja, es, pt-BR, de, fr, it, ru, ko, tr, id, pl, nl, vi, zh-Hant, zh-Hans, th) добавлен блок релиза **Android 1.0.38** (улучшенный поиск обложек для редких треков, ремиксов и совместных релизов; более чёткая типографика деки и обновлённая иконка EQ; более быстрый запуск, плавные переходы обложек и быстрое открытие Studio; мягкие уведомления об обновлениях внутри приложения). Контент 1.0.21 (Stems, iPad, Covers) сохранён полностью.
+2. Запущен `_build/update_dates.py`: обновлены JSON-LD `dateModified` и `sitemap.xml` `<lastmod>` до `2026-12-02`, задеплоено в `main` (`e2e724b`).
+3. Google Search Console (аккаунт Highroller Boys, ресурс `https://vibedeckplayer.app/`): переотправлен `sitemap.xml`. Снимок метрик за 3 мес: 323 клика, 6 678 показов, CTR 4.8%, ср. позиция 8.7, 201 страница в индексе, 0 ошибок. При ручном запросе индексации `/whats-new/` появилась капча Google (при необходимости подтвердить вручную в браузере).
+4. Google Play Console (Android): отправлен на проверку релиз `1.0.38 (52)`, URL сайта в карточке исправлен на `https://vibedeckplayer.app`, добавлены 5 официальных тегов, приостановлен устаревший трек Alpha, подготовлены 4 новые ASO-локали (`en-GB`, `es-ES`, `es-US`, `it-IT` — всего 11 языков).
+
 
 ## Главные скрипты (в `_build`)
 - `verify_site.py`: проверка всего сайта перед публикацией
