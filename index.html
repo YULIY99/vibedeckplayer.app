@@ -78,7 +78,7 @@
    },
    "primaryImageOfPage": "https://vibedeckplayer.app/assets/img/vibedeck-og-1200x630.jpg",
    "datePublished": "2026-07-12",
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-08"
   },
   {
    "@type": "Organization",
@@ -94,6 +94,7 @@
    "sameAs": [
     "https://apps.apple.com/us/developer/yuliy-metelskiy/id6784724922",
     "https://play.google.com/store/apps/developer?id=VibeDeck",
+    "https://www.youtube.com/@vibedeckplayer",
     "https://www.threads.com/@vibedeck.studio"
    ]
   },
@@ -239,6 +240,28 @@
      }
     }
    ]
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://vibedeckplayer.app/#video-covers-pitch",
+   "name": "VibeDeck Player: Smart Cover Search, Speed & Pitch Control",
+   "description": "Demo of VibeDeck offline music player on iPhone: smart album artwork search, slowed and sped up speed control, and real-time pitch shifting.",
+   "thumbnailUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-covers-pitch-poster.jpg",
+   "embedUrl": "https://www.youtube.com/embed/HpNVqs32Uok",
+   "contentUrl": "https://youtube.com/shorts/HpNVqs32Uok",
+   "uploadDate": "2026-12-07T19:00:00Z",
+   "duration": "PT23S"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://vibedeckplayer.app/#video-studio-stems",
+   "name": "VibeDeck Player: Live Stems, Key Shift & Audio Effects",
+   "description": "Demo of VibeDeck Player on iPhone: split vocals and instrumental, mix them live, adjust BPM and key, and add studio reverb or bass boost offline.",
+   "thumbnailUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-studio-stems-poster.jpg",
+   "embedUrl": "https://www.youtube.com/embed/MpXDvJSgPf0",
+   "contentUrl": "https://youtube.com/shorts/MpXDvJSgPf0",
+   "uploadDate": "2026-12-08T19:00:00Z",
+   "duration": "PT31S"
   }
  ]
 }
@@ -269,6 +292,53 @@
       <div data-parallax="0.04" style="position:relative;z-index:1;width:clamp(250px,74vw,360px);filter:drop-shadow(0 40px 60px rgba(30,159,214,.28))"><picture><source type="image/avif" srcset="/assets/img/vibedeck-iphone-now-playing-apple-360.avif 360w, /assets/img/vibedeck-iphone-now-playing-apple-540.avif 540w, /assets/img/vibedeck-iphone-now-playing-apple-720.avif 720w, /assets/img/vibedeck-iphone-now-playing-apple-1068.avif 1068w" sizes="(min-width: 1024px) 360px, 74vw"><source type="image/webp" srcset="/assets/img/vibedeck-iphone-now-playing-apple-360.webp 360w, /assets/img/vibedeck-iphone-now-playing-apple-540.webp 540w, /assets/img/vibedeck-iphone-now-playing-apple-720.webp 720w, /assets/img/vibedeck-iphone-now-playing-apple-1068.webp 1068w" sizes="(min-width: 1024px) 360px, 74vw"><img src="/assets/img/vibedeck-iphone-now-playing-apple-720.webp" alt="VibeDeck offline music player for iPhone with pitch control and equalizer" width="1068" height="2206" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto"></picture></div>
     </div>
   </div>
+</section>
+<section class="section" id="demos" aria-labelledby="demos-title">
+  <style>
+    .demos-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:36px;max-width:820px;margin-inline:auto}
+    .demo-card{border-radius:var(--r-lg);border:1px solid var(--line);background:rgba(255,255,255,.02);padding:clamp(14px,2vw,20px);box-shadow:0 40px 100px -48px rgba(30,159,214,.35)}
+    .demo-frame{position:relative;aspect-ratio:9/16;border-radius:calc(var(--r-lg) - 6px);overflow:hidden;border:1px solid var(--line);background:#eef3f7}
+    .demo-frame img,.demo-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:cover}
+    .demo-play{position:absolute;inset:0;border:0;padding:0;background:transparent;cursor:pointer;display:grid;place-items:center}
+    .demo-play span{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:rgba(8,14,24,.78);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(10px);color:#fff;transition:transform .18s ease,background .18s ease}
+    .demo-play:hover span{transform:scale(1.07);background:rgba(30,159,214,.92)}
+    .demo-card h3{margin:16px 0 6px;font-size:18px}
+    .demo-card p{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.5}
+    .demo-yt{font-size:13px;color:var(--accent-2);text-decoration:none}
+    .demo-yt:hover{text-decoration:underline}
+    @media (max-width:739px){.demos-grid{grid-template-columns:1fr;max-width:360px}}
+  </style>
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <div><h2 class="h2" id="demos-title">See VibeDeck in action. <span class="soft">Two live demos.</span></h2></div>
+      <p class="lede">Watch how VibeDeck Player works on your phone: split vocals and instrumental, shift speed and key in real time, add studio effects, and find cover art offline.</p>
+    </div>
+    <div class="demos-grid" data-reveal>
+      <article class="demo-card">
+        <div class="demo-frame" data-yt-id="HpNVqs32Uok">
+          <img src="/assets/video/vibedeck-promo-covers-pitch-poster.jpg" alt="VibeDeck Player YouTube Short: smart cover art search and real-time pitch and speed control" width="540" height="960" loading="lazy" decoding="async">
+          <button class="demo-play" type="button" aria-label="Play VibeDeck Player demo on YouTube: Smart cover search and live pitch">
+            <span><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+        </div>
+        <h3>Smart cover search &amp; live pitch</h3>
+        <p>Find clean artwork for any track and adjust speed or pitch in real time right from the player.</p>
+        <a class="demo-yt mono" href="https://youtube.com/shorts/HpNVqs32Uok" target="_blank" rel="noopener">Watch on YouTube (@vibedeckplayer) ↗</a>
+      </article>
+      <article class="demo-card">
+        <div class="demo-frame" data-yt-id="MpXDvJSgPf0">
+          <img src="/assets/video/vibedeck-promo-studio-stems-poster.jpg" alt="VibeDeck Player YouTube Short: live vocal and instrumental stems, key shift and reverb effects" width="540" height="960" loading="lazy" decoding="async">
+          <button class="demo-play" type="button" aria-label="Play VibeDeck Player demo on YouTube: Live stems, Studio and effects">
+            <span><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+        </div>
+        <h3>Live stems, Studio &amp; effects</h3>
+        <p>Separate vocals from the beat, mix them live, adjust tempo and key, and dial in studio effects.</p>
+        <a class="demo-yt mono" href="https://youtube.com/shorts/MpXDvJSgPf0" target="_blank" rel="noopener">Watch on YouTube (@vibedeckplayer) ↗</a>
+      </article>
+    </div>
+  </div>
+  <script>document.querySelectorAll('#demos .demo-play').forEach(btn=>{btn.addEventListener('click',()=>{const box=btn.closest('.demo-frame');const id=box.dataset.ytId;const f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.title='VibeDeck Player YouTube demo';box.innerHTML='';box.appendChild(f);});});</script>
 </section>
 <style>.studio-points li{grid-template-columns:1fr}.panel{min-height:0}</style>
 <style>@media (max-width:899px){.feat-block .studio-feature-grid,#studio .studio-feature-grid{gap:0}.feat-block .studio-copy,#studio .studio-copy{display:contents}.feat-block .studio-copy>.h2{order:1;margin-bottom:20px}.feat-block .studio-art{order:2;padding:0 0 28px}.feat-block .studio-copy>.lede,.feat-block .studio-copy>.studio-points,.feat-block .studio-copy>.studio-link{order:3}.feat-block .studio-copy>.how-card{order:4}}</style>
