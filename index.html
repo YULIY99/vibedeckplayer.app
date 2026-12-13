@@ -78,7 +78,7 @@
    },
    "primaryImageOfPage": "https://vibedeckplayer.app/assets/img/vibedeck-og-1200x630.jpg",
    "datePublished": "2026-07-12",
-   "dateModified": "2026-12-11"
+   "dateModified": "2026-12-13"
   },
   {
    "@type": "Organization",
@@ -245,10 +245,9 @@
    "@type": "VideoObject",
    "@id": "https://vibedeckplayer.app/#video-dj-studio-stems",
    "name": "VibeDeck Player: Studio, Stems, Sampler & EQ",
-   "description": "VibeDeck Player on iPhone: Studio with beat-synced loops and live FX, on-device Stems separation, system audio Sampler, and switchable 3-band DJ / 8-band EQ with limiter and mono check.",
+   "description": "VibeDeck Player on iPhone: Studio with beat-synced loops and live FX, Stems separation, system audio Sampler, and DJ Tools with EQ, limiter and mono check.",
    "thumbnailUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-dj-studio-stems-poster.jpg",
-   "embedUrl": "https://www.youtube.com/embed/EdZgQldDkyI",
-   "contentUrl": "https://youtube.com/shorts/EdZgQldDkyI",
+   "contentUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-dj-studio-stems.mp4",
    "uploadDate": "2026-12-09T21:00:00Z",
    "duration": "PT47S"
   },
@@ -258,8 +257,7 @@
    "name": "VibeDeck Player: Live Stems, Key Shift & Audio Effects",
    "description": "Demo of VibeDeck Player on iPhone: split vocals and instrumental, mix them live, adjust BPM and key, and add studio reverb or bass boost offline.",
    "thumbnailUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-studio-stems-poster.jpg",
-   "embedUrl": "https://www.youtube.com/embed/MpXDvJSgPf0",
-   "contentUrl": "https://youtube.com/shorts/MpXDvJSgPf0",
+   "contentUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-studio-stems.mp4",
    "uploadDate": "2026-12-08T19:00:00Z",
    "duration": "PT31S"
   }
@@ -313,19 +311,19 @@
     </div>
     <div class="demos-grid" data-reveal>
       <article class="demo-card">
-        <div class="demo-frame" data-yt-id="EdZgQldDkyI">
-          <img src="/assets/video/vibedeck-promo-dj-studio-stems-poster.jpg" alt="VibeDeck Player YouTube Short: Studio, Stems, Sampler and switchable 3-band DJ / 8-band EQ" width="540" height="960" loading="lazy" decoding="async">
-          <button class="demo-play" type="button" aria-label="Play VibeDeck Player demo on YouTube: Studio, Stems, Sampler and EQ">
+        <div class="demo-frame" data-video-src="/assets/video/vibedeck-promo-dj-studio-stems.mp4" data-poster="/assets/video/vibedeck-promo-dj-studio-stems-poster.jpg">
+          <img src="/assets/video/vibedeck-promo-dj-studio-stems-poster.jpg" alt="VibeDeck Player demo: Studio, Stems, Sampler and DJ Tools" width="540" height="960" loading="lazy" decoding="async">
+          <button class="demo-play" type="button" aria-label="Play VibeDeck Player demo: Studio, Stems, Sampler and EQ">
             <span><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
           </button>
         </div>
         <h3>Studio, Stems, Sampler &amp; EQ</h3>
-        <p>Beat-synced loops and live FX, on-device Stems separation, system audio Sampler, and 3-band DJ / 8-band EQ.</p>
+        <p>Beat-synced loops and live FX, Stems separation, system audio Sampler, and DJ Tools with EQ, limiter, and mono check.</p>
       </article>
       <article class="demo-card">
-        <div class="demo-frame" data-yt-id="MpXDvJSgPf0">
-          <img src="/assets/video/vibedeck-promo-studio-stems-poster.jpg" alt="VibeDeck Player YouTube Short: live vocal and instrumental stems, key shift and reverb effects" width="540" height="960" loading="lazy" decoding="async">
-          <button class="demo-play" type="button" aria-label="Play VibeDeck Player demo on YouTube: Live stems, Studio and effects">
+        <div class="demo-frame" data-video-src="/assets/video/vibedeck-promo-studio-stems.mp4" data-poster="/assets/video/vibedeck-promo-studio-stems-poster.jpg">
+          <img src="/assets/video/vibedeck-promo-studio-stems-poster.jpg" alt="VibeDeck Player demo: live vocal and instrumental stems, key shift and reverb effects" width="540" height="960" loading="lazy" decoding="async">
+          <button class="demo-play" type="button" aria-label="Play VibeDeck Player demo: Live stems, Studio and effects">
             <span><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
           </button>
         </div>
@@ -334,7 +332,7 @@
       </article>
     </div>
   </div>
-  <script>document.querySelectorAll('#demos .demo-play').forEach(btn=>{btn.addEventListener('click',()=>{const box=btn.closest('.demo-frame');const id=box.dataset.ytId;const f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.title='VibeDeck Player YouTube demo';box.innerHTML='';box.appendChild(f);});});</script>
+  <script>document.querySelectorAll('#demos .demo-play').forEach(btn=>{btn.addEventListener('click',()=>{const box=btn.closest('.demo-frame');const v=document.createElement('video');v.src=box.dataset.videoSrc;v.poster=box.dataset.poster;v.controls=true;v.autoplay=true;v.playsInline=true;v.preload='auto';v.style.cssText='width:100%;height:100%;object-fit:cover;display:block;border:0;background:#000';box.innerHTML='';box.appendChild(v);v.play().catch(()=>{});});});</script>
 </section>
 <style>.studio-points li{grid-template-columns:1fr}.panel{min-height:0}</style>
 <style>@media (max-width:899px){.feat-block .studio-feature-grid,#studio .studio-feature-grid{gap:0}.feat-block .studio-copy,#studio .studio-copy{display:contents}.feat-block .studio-copy>.h2{order:1;margin-bottom:20px}.feat-block .studio-art{order:2;padding:0 0 28px}.feat-block .studio-copy>.lede,.feat-block .studio-copy>.studio-points,.feat-block .studio-copy>.studio-link{order:3}.feat-block .studio-copy>.how-card{order:4}}</style>
