@@ -78,7 +78,7 @@
    },
    "primaryImageOfPage": "https://vibedeckplayer.app/assets/img/vibedeck-og-1200x630.jpg",
    "datePublished": "2026-07-12",
-   "dateModified": "2026-12-13"
+   "dateModified": "2026-12-16"
   },
   {
    "@type": "Organization",
@@ -260,6 +260,16 @@
    "contentUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-studio-stems.mp4",
    "uploadDate": "2026-12-08T19:00:00Z",
    "duration": "PT31S"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://vibedeckplayer.app/#video-vibemod",
+   "name": "VibeDeck Player: VibeMod Reactive Lighting (Coming Soon)",
+   "description": "Sneak peek of the upcoming VibeMod update in VibeDeck Player: beat-reactive lighting and dynamic player modes, dropping this week.",
+   "thumbnailUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-vibemod-poster.jpg",
+   "contentUrl": "https://vibedeckplayer.app/assets/video/vibedeck-promo-vibemod.mp4",
+   "uploadDate": "2026-12-16T20:00:00Z",
+   "duration": "PT15S"
   }
  ]
 }
@@ -293,7 +303,7 @@
 </section>
 <section class="section" id="demos" aria-labelledby="demos-title">
   <style>
-    .demos-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:36px;max-width:820px;margin-inline:auto}
+    .demos-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,32px);margin-top:36px;max-width:1120px;margin-inline:auto}
     .demo-card{border-radius:var(--r-lg);border:1px solid var(--line);background:rgba(255,255,255,.02);padding:clamp(14px,2vw,20px);box-shadow:0 40px 100px -48px rgba(30,159,214,.35)}
     .demo-frame{position:relative;aspect-ratio:9/16;border-radius:calc(var(--r-lg) - 6px);overflow:hidden;border:1px solid var(--line);background:#eef3f7}
     .demo-frame img,.demo-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:cover}
@@ -330,9 +340,19 @@
         <h3>Live stems, Studio &amp; effects</h3>
         <p>Separate vocals from the beat, mix them live, adjust tempo and key, and dial in studio effects.</p>
       </article>
+      <article class="demo-card">
+        <div class="demo-frame" data-video-src="/assets/video/vibedeck-promo-vibemod.mp4" data-poster="/assets/video/vibedeck-promo-vibemod-poster.jpg" data-loop="1">
+          <img src="/assets/video/vibedeck-promo-vibemod-poster.jpg" alt="VibeDeck Player demo: VibeMod reactive lighting coming soon" width="540" height="960" loading="lazy" decoding="async">
+          <button class="demo-play" type="button" aria-label="Play VibeDeck Player demo: VibeMod Reactive Lighting">
+            <span><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+        </div>
+        <h3>VibeMod Reactive Lighting — Coming Soon</h3>
+        <p>Sneak peek of the upcoming VibeMod update: beat-reactive lighting and dynamic player modes, dropping this week.</p>
+      </article>
     </div>
   </div>
-  <script>document.querySelectorAll('#demos .demo-play').forEach(btn=>{btn.addEventListener('click',()=>{const box=btn.closest('.demo-frame');const v=document.createElement('video');v.src=box.dataset.videoSrc;v.poster=box.dataset.poster;v.controls=true;v.autoplay=true;v.playsInline=true;v.preload='auto';v.style.cssText='width:100%;height:100%;object-fit:cover;display:block;border:0;background:#000';box.innerHTML='';box.appendChild(v);v.play().catch(()=>{});});});</script>
+  <script>document.querySelectorAll('#demos .demo-play').forEach(btn=>{btn.addEventListener('click',()=>{const box=btn.closest('.demo-frame');const v=document.createElement('video');v.src=box.dataset.videoSrc;v.poster=box.dataset.poster;v.controls=true;v.autoplay=true;v.playsInline=true;v.preload='auto';if(box.dataset.loop==='1'){v.loop=true;v.muted=true;}v.style.cssText='width:100%;height:100%;object-fit:cover;display:block;border:0;background:#000';box.innerHTML='';box.appendChild(v);v.play().catch(()=>{});});});</script>
 </section>
 <style>.studio-points li{grid-template-columns:1fr}.panel{min-height:0}</style>
 <style>@media (max-width:899px){.feat-block .studio-feature-grid,#studio .studio-feature-grid{gap:0}.feat-block .studio-copy,#studio .studio-copy{display:contents}.feat-block .studio-copy>.h2{order:1;margin-bottom:20px}.feat-block .studio-art{order:2;padding:0 0 28px}.feat-block .studio-copy>.lede,.feat-block .studio-copy>.studio-points,.feat-block .studio-copy>.studio-link{order:3}.feat-block .studio-copy>.how-card{order:4}}</style>
