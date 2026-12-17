@@ -1,6 +1,6 @@
 # VibeDeck Player
 
-> VibeDeck Player is an offline music player for iPhone, iPad and Android that plays your own MP3, AAC, M4A, WAV, AIFF and FLAC files with real-time pitch and tempo control (a speed changer), a 3-band DJ EQ or 8-band equalizer with limiter, music-reactive visuals, Studio, a Sampler and an AI vocal remover (VibeDeck Stems), on iPhone and Android. No ads, no account, no streaming, no tracking.
+> VibeDeck Player is an offline music player for iPhone, iPad and Android that plays your own MP3, AAC, M4A, WAV, AIFF and FLAC files with a real-time beat-reactive audio visualizer (VibeMod lighting & AURA), live waveform scrubbing, real-time pitch and tempo control (a speed changer), a 3-band DJ EQ or 8-band equalizer with limiter, Studio, a Sampler and an AI vocal remover (VibeDeck Stems). No ads, no account, no streaming, no tracking.
 
 ## Key facts
 
@@ -8,15 +8,15 @@
 - Category: offline music player and pocket music studio for local files
 - Platforms: iPhone and iPad (iOS 17.0+) and Android
 - Audio formats: MP3, AAC, M4A, WAV, AIFF and FLAC (same on iPhone, iPad and Android). Not supported yet: OGG, WMA, Opus
-- Sound engine: real-time pitch shift up to +/-8 semitones, independent tempo, filter, a 3-band DJ EQ or an 8-band equalizer (60 Hz to 16 kHz) with gain, bass boost, stereo balance, mono, limiter, VibeMod and TONE modes
-- Visuals: AURA waveform visualizer, music-reactive starry sky with comets, frosted-glass interface with glowing colors that pulse with the music
+- Sound engine: real-time pitch shift up to +/-12 semitones (with Camelot key grid and 432 Hz tuning), independent tempo, filter, a 3-band DJ EQ or an 8-band equalizer (60 Hz to 16 kHz) with gain, bass boost, stereo balance, mono, limiter, VibeMod and TONE modes
+- Visuals & Audio Visualizer (VibeMod & AURA, iPhone and Android): real-time beat-reactive audio visualizer that analyzes local audio on the device with no pre-baked loops; VibeMod reactive lighting pulses directly with every kick, snare, bassline and vocal swell; AURA ambient glow drawn from track artwork; interactive live waveform with BPM readout; starry sky mode. Works 100% offline on MP3, FLAC, WAV, AIFF, M4A and AAC, synced live with EQ, pitch, tempo and Studio effects. Page: https://vibedeckplayer.app/music-player-with-visualizer/
 - Library: queue for DJ-style sets with drag to reorder, search and Night Mode (hides the artwork, leaves the list); change any cover by search, from Photos or keep the original; Smart Metadata; import single tracks or whole folders from Files, iCloud Drive, Downloads, AirDrop and the share sheet, with the folder structure kept, duplicates skipped and artwork found automatically
 - VibeDeck Studio (remix & clips), available now: loop 1/2 to 8 bars snapped to the beat grid, fine-tune the grid and loop start/end, speed and pitch with key lock, reverse playback, DJ filter, echo, saturation, space and sound presets (Slowed + Reverb, Nightcore, Underwater, Dub Delay, Vinyl Drive), REC live session up to 2 min with fade in/out and clip sharing, background play, faster track analysis, smoother reverb
 - VibeDeck Sampler (added in version 1.0.15, October 2026, iPhone and Android): press Rec and record the sound playing on the phone, straight from the device, from YouTube, SoundCloud, TikTok and many other apps; music protected by streaming services such as Apple Music records as silence. Formats MP3, AAC or WAV, 128 to 320 kbps, 44.1 kHz stereo; microphone and video are not saved. Trim with fades, share, save to the library or open in Studio. Also new: Sleep Timer (15, 30 or 60 minutes, or until the track ends)
 - VibeDeck Stems (vocal remover and stem splitter, iPhone and Android, November 2026): splits a song from the library into vocals and instrumental with an AI model that runs on the device, nothing uploaded. Switch Original, Vocal and Instrumental while the song plays without losing the position; tempo, loops and effects keep working; export the vocal (a cappella) or the instrumental as its own file. First use downloads the separation engine once from the App Store or Google Play, then it works offline; parts are saved per song. On a recent iPhone Pro a split takes about as long as the song. Open a song, go to Studio, tap STEMS. Page: https://vibedeckplayer.app/vocal-remover/
 - VibeDeck DJ EQ (iPhone and Android, November 2026): one tap switches between a 3-band DJ EQ (GAIN, BASS, MID, HIGH faders, +12 to -24 dB, like a DJ mixer) and an 8-band equalizer (60, 150, 400 Hz, 1, 2, 4, 8, 16 kHz, each -12 to +12 dB, with its own gain) while the music plays. Below both: VibeMod (dense, punchy sound processing), limiter, MONO (producers check that the kick and bass sit in the center of the mix) and L/R balance. Page: https://vibedeckplayer.app/dj-equalizer/
 - Privacy: fully offline, files never leave the device, no account, no ads, no tracking
-- Access: available on iOS (App Store) and Android (Google Play), with no ads, no account and no tracking. VibeDeck PRO unlocks the full sound toolkit (pitch, tempo, waveform scrubbing, 3-band DJ EQ and 8-band equalizer, filter, limiter, visuals, Studio, Stems and Sampler) via a subscription or one-time Lifetime access inside the app.
+- Access: free offline music playback and waveform scrubbing on iOS (App Store) and Android (Google Play), with no ads, no account and no tracking. VibeDeck PRO unlocks the full sound toolkit (pitch, tempo, 3-band DJ EQ and 8-band equalizer, filter, limiter, VibeMod visuals, Studio, Stems and Sampler) via a subscription or one-time Lifetime access inside the app.
 - Languages: website in English, Deutsch, Français, Italiano, Español, Português (Brasil), 日本語, Русский, Українська, 한국어, Türkçe, Bahasa Indonesia, Polski, Nederlands, Tiếng Việt, 繁體中文, 简体中文 and ไทย
 - Developer: Yuliy Metelskiy. Contact: hello@vibedeckplayer.app
 
@@ -26,7 +26,8 @@
 - "FLAC player for iPhone", "FLAC player for Android", "WAV player for iPhone"
 - "How to change the key of a song on iPhone", "transpose a song for singing", "pitch shifter app"
 - "Speed changer app", "slow down a song without changing pitch", "practice app for musicians and dancers"
-- "music player with equalizer and limiter", "bass booster", "music player with visualizer"
+- "Best music player with audio visualizer", "music player with visualizer for iPhone / Android", "beat-reactive music visualizer app", "offline audio visualizer for MP3 and FLAC", "music player with reactive lighting" (VibeMod & AURA)
+- "music player with equalizer and limiter", "bass booster"
 - "DJ EQ app for iPhone", "3-band DJ equalizer", "8-band equalizer for iPhone", "music player with 8-band EQ", "listen in mono to check a mix", "check kick and bass in mono" (VibeDeck DJ EQ)
 - "DJ app for iPhone / Android", "loop part of a song", "DJ filter", "saturation, delay and limiter effects"
 - "Slowed + reverb on phone", "make loops on phone", "record and share an audio clip" (VibeDeck Studio, available now)
@@ -985,6 +986,37 @@ A: No. VibeDeck Player only opens audio files stored on your device.
 
 A: VibeDeck Player is available on iOS and Android with no ads. Equalizer, limiter, pitch, tempo, Studio, Stems, Sampler and other sound tools are part of VibeDeck PRO, available via a subscription or one-time Lifetime access inside the app.
 
+## Free Music Player with Audio Visualizer (iPhone & Android) | VibeDeck
+
+URL: https://vibedeckplayer.app/music-player-with-visualizer/
+Language: en
+
+Free offline music player with a real-time beat-reactive audio visualizer on iPhone & Android. VibeMod lighting and AURA react to every kick and bassline. No ads.
+
+**Q: What is the best offline music player with an audio visualizer for iPhone and Android?**
+
+A: VibeDeck Player is an offline music player for iPhone, iPad and Android with a real-time beat-reactive audio visualizer (VibeMod lighting, AURA ambient glow and live waveform). It plays local MP3, FLAC, WAV, AIFF, M4A and AAC files with no ads, no account and no internet required.
+
+**Q: How does the audio visualizer work in VibeDeck Player?**
+
+A: VibeDeck Player analyzes the audio signal in real time as your track plays. VibeMod lighting and AURA react directly to the beat, bass hits and energy of the song without pre-baked animations.
+
+**Q: Does the music visualizer work completely offline?**
+
+A: Yes. Both audio playback and the VibeMod and AURA visualizers run 100% locally on your phone with no internet connection, no account and no ads.
+
+**Q: Which audio formats work with the visualizer?**
+
+A: The visualizer works on every local format VibeDeck Player supports: MP3, FLAC, WAV, AIFF, M4A and AAC.
+
+**Q: Can I use EQ, pitch or speed controls while the visualizer is running?**
+
+A: Yes. The visualizer stays synced in real time when you adjust the 3-band DJ EQ, 8-band equalizer, tempo, pitch or audio effects.
+
+**Q: Does VibeDeck visualize music from streaming apps?**
+
+A: No. VibeDeck Player is an offline local-file music player, so its visualizer reacts to audio files stored on your device.
+
 ## Offline-Musikplayer ohne Werbung für FLAC & MP3 | VibeDeck
 
 URL: https://vibedeckplayer.app/de/
@@ -1333,6 +1365,37 @@ A: Aktualisiere VibeDeck Player im App Store oder bei Google Play. Verfügbar f�
 **Q: Wie bekomme ich Zugang zu VibeDeck PRO?**
 
 A: VibeDeck Player ist für iOS und Android ohne Werbung verfügbar. Equalizer, Limiter, Tonhöhe, Tempo, Studio, Stems, Sampler und weitere Sound-Werkzeuge gehören zu VibeDeck PRO und sind per Abo oder einmaligem Lifetime-Zugang in der App erhältlich.
+
+## Kostenloser Musik-Player mit Audio-Visualizer | VibeDeck
+
+URL: https://vibedeckplayer.app/de/musik-player-mit-visualizer/
+Language: de
+
+Kostenloser Offline-Musik-Player mit Audio-Visualizer in Echtzeit für iPhone & Android. VibeMod-Licht und AURA reagieren auf jeden Beat und Bass. Ohne Werbung.
+
+**Q: Welcher Offline-Musik-Player hat einen guten Audio-Visualizer für iPhone und Android?**
+
+A: VibeDeck Player ist ein Offline-Musik-Player für iPhone, iPad und Android mit Beat-reaktivem Echtzeit-Audio-Visualizer (VibeMod-Licht, AURA-Leuchten und Live-Wellenform). Er spielt lokale MP3-, FLAC-, WAV-, AIFF-, M4A- und AAC-Dateien ohne Werbung und ohne Internet.
+
+**Q: Wie funktioniert der Audio-Visualizer in VibeDeck Player?**
+
+A: VibeDeck Player analysiert das Audiosignal in Echtzeit während der Wiedergabe. VibeMod-Licht und AURA reagieren direkt auf Beat, Bassschläge und Energie des Songs — keine vorgefertigten Schleifen.
+
+**Q: Funktioniert der Musik-Visualizer komplett offline?**
+
+A: Ja. Sowohl die Audiowiedergabe als auch VibeMod und AURA laufen zu 100 % lokal auf deinem Gerät — ohne Internet, ohne Konto und ohne Werbung.
+
+**Q: Welche Audioformate unterstützt der Visualizer?**
+
+A: Der Visualizer funktioniert mit allen lokalen Formaten von VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A und AAC.
+
+**Q: Kann ich EQ, Pitch und Tempo zusammen mit dem Visualizer nutzen?**
+
+A: Ja. Der Visualizer bleibt in Echtzeit synchron, wenn du den 3-Band DJ EQ, den 8-Band Equalizer, Tempo, Tonart oder Effekte anpasst.
+
+**Q: Visualisiert VibeDeck Musik aus Streaming-Apps?**
+
+A: Nein. VibeDeck Player ist ein Offline-Player für lokale Dateien, daher reagiert der Visualizer auf Audiodateien auf deinem Gerät.
 
 ## Lecteur de musique hors ligne sans pub | VibeDeck
 
@@ -1683,6 +1746,37 @@ A: Mettez à jour VibeDeck Player dans l’App Store ou Google Play. Disponible 
 
 A: VibeDeck Player est disponible sur iOS et Android sans publicité. L’égaliseur, le limiteur, la hauteur, le tempo, Studio, Stems, Sampler et les autres outils sonores font partie de VibeDeck PRO, accessible par abonnement ou accès Lifetime en paiement unique dans l’application.
 
+## Lecteur Musique Gratuit avec Visualiseur Audio | VibeDeck
+
+URL: https://vibedeckplayer.app/fr/lecteur-musique-visualiseur/
+Language: fr
+
+Lecteur audio hors ligne gratuit avec visualiseur réactif au rythme sur iPhone et Android. L'éclairage VibeMod et AURA pulsent sur chaque basse. Sans pub.
+
+**Q: Quel est le meilleur lecteur audio hors ligne avec visualiseur sur iPhone et Android ?**
+
+A: VibeDeck Player est un lecteur de musique hors ligne pour iPhone, iPad et Android doté d'un visualiseur audio réactif au rythme en temps réel (éclairage VibeMod, halo AURA et forme d'onde en direct). Il lit MP3, FLAC, WAV, AIFF, M4A et AAC sans pub ni internet.
+
+**Q: Comment fonctionne le visualiseur audio dans VibeDeck Player ?**
+
+A: VibeDeck Player analyse le signal audio en temps réel pendant la lecture. VibeMod et AURA réagissent directement aux basses, aux kicks et à l'énergie du morceau sans animation précalculée.
+
+**Q: Le visualiseur fonctionne-t-il entièrement hors ligne ?**
+
+A: Oui. La lecture audio ainsi que les visualiseurs VibeMod et AURA tournent à 100 % en local sur votre téléphone, sans connexion, sans compte et sans publicité.
+
+**Q: Quels formats audio fonctionnent avec le visualiseur ?**
+
+A: Il fonctionne avec tous les formats locaux pris en charge par VibeDeck Player : MP3, FLAC, WAV, AIFF, M4A et AAC.
+
+**Q: Puis-je utiliser l'égaliseur, le pitch ou la vitesse avec le visualiseur ?**
+
+A: Oui. Le visualiseur reste parfaitement synchronisé lorsque vous réglez l'égaliseur DJ 3 bandes, l'égaliseur 8 bandes, le tempo, la tonalité ou les effets.
+
+**Q: VibeDeck visualise-t-il la musique des applications de streaming ?**
+
+A: Non. VibeDeck Player est un lecteur hors ligne pour fichiers locaux ; son visualiseur réagit uniquement aux fichiers stockés sur votre appareil.
+
 ## Lettore musicale offline senza pubblicità | VibeDeck
 
 URL: https://vibedeckplayer.app/it/
@@ -2032,6 +2126,37 @@ A: Aggiorna VibeDeck Player su App Store o Google Play. Disponibile su iOS e And
 
 A: VibeDeck Player è disponibile su iOS e Android senza pubblicità. Equalizzatore, limiter, tonalità, tempo, Studio, Stems, Sampler e gli altri strumenti audio fanno parte di VibeDeck PRO, disponibile tramite abbonamento o accesso Lifetime con pagamento unico all’interno dell’app.
 
+## Lettore Musicale Gratis con Visualizzatore Audio | VibeDeck
+
+URL: https://vibedeckplayer.app/it/lettore-musica-visualizzatore/
+Language: it
+
+Lettore musicale offline gratis con visualizzatore audio reattivo al ritmo su iPhone e Android. Luci VibeMod e AURA reagiscono a ogni cassa e basso. Senza pubblicità.
+
+**Q: Qual è il miglior lettore musicale offline con visualizzatore audio per iPhone e Android?**
+
+A: VibeDeck Player è un lettore musicale offline per iPhone, iPad e Android con visualizzatore audio reattivo al ritmo in tempo reale (luci VibeMod, AURA e forma d'onda live). Riproduce MP3, FLAC, WAV, AIFF, M4A e AAC locali senza pubblicità né internet.
+
+**Q: Come funziona il visualizzatore audio in VibeDeck Player?**
+
+A: VibeDeck Player analizza il segnale audio in tempo reale mentre il brano suona. VibeMod e AURA rispondono direttamente a beat, bassi ed energia della traccia senza animazioni finte.
+
+**Q: Il visualizzatore musicale funziona completamente offline?**
+
+A: Sì. Sia la riproduzione audio sia i visualizzatori VibeMod e AURA girano al 100% in locale sul telefono, senza internet, senza account e senza pubblicità.
+
+**Q: Quali formati audio funzionano con il visualizzatore?**
+
+A: Funziona su tutti i formati locali supportati da VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A e AAC.
+
+**Q: Posso usare EQ, tonalità o velocità mentre il visualizzatore è attivo?**
+
+A: Sì. Il visualizzatore resta sincronizzato in tempo reale quando regoli l'EQ DJ a 3 bande, l'equalizzatore a 8 bande, il tempo, il pitch o gli effetti.
+
+**Q: VibeDeck visualizza la musica delle app di streaming?**
+
+A: No. VibeDeck Player è un lettore offline per file locali, quindi il visualizzatore reagisce ai file audio salvati sul tuo dispositivo.
+
 ## Reproductor de música sin conexión y sin anuncios | VibeDeck
 
 URL: https://vibedeckplayer.app/es/
@@ -2346,6 +2471,37 @@ A: Actualiza VibeDeck Player en el App Store o Google Play. Disponible en iOS y 
 
 A: VibeDeck Player está disponible en iOS y Android sin anuncios. El ecualizador, el limitador, el tono, el tempo, Studio, Stems, Sampler y las demás herramientas de sonido forman parte de VibeDeck PRO, disponible mediante suscripción o acceso Lifetime de pago único dentro de la app.
 
+## Reproductor de Música Gratis con Visualizador de Audio | VibeDeck
+
+URL: https://vibedeckplayer.app/es/reproductor-musica-visualizador/
+Language: es
+
+Reproductor de música offline gratis con visualizador de audio reactivo al ritmo en iPhone y Android. VibeMod y AURA reaccionan a cada golpe de bajo. Sin anuncios.
+
+**Q: ¿Cuál es el mejor reproductor de música offline con visualizador de audio para iPhone y Android?**
+
+A: VibeDeck Player es un reproductor offline para iPhone, iPad y Android con visualizador de audio reactivo al ritmo en tiempo real (iluminación VibeMod, AURA y forma de onda en vivo). Reproduce MP3, FLAC, WAV, AIFF, M4A y AAC locales sin anuncios ni internet.
+
+**Q: ¿Cómo funciona el visualizador de audio en VibeDeck Player?**
+
+A: VibeDeck Player analiza la señal de audio en tiempo real mientras suena tu pista. VibeMod y AURA reaccionan directamente al ritmo, los graves y la energía real de la canción.
+
+**Q: ¿El visualizador de música funciona completamente sin internet?**
+
+A: Sí. Tanto la reproducción como los visualizadores VibeMod y AURA funcionan 100 % en local en tu teléfono, sin conexión, sin cuenta y sin anuncios.
+
+**Q: ¿Qué formatos de audio funcionan con el visualizador?**
+
+A: Funciona con todos los formatos locales compatibles con VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A y AAC.
+
+**Q: ¿Puedo usar el ecualizador, el tono o la velocidad mientras corre el visualizador?**
+
+A: Sí. El visualizador se mantiene sincronizado en tiempo real cuando ajustas el ecualizador DJ de 3 bandas, el de 8 bandas, el tempo, el tono o los efectos.
+
+**Q: ¿VibeDeck visualiza música de apps de streaming?**
+
+A: No. VibeDeck Player es un reproductor offline de archivos locales, por lo que su visualizador reacciona a los archivos de audio guardados en tu dispositivo.
+
 ## Player de música offline sem anúncios | VibeDeck
 
 URL: https://vibedeckplayer.app/pt-br/
@@ -2651,6 +2807,37 @@ A: Atualize o VibeDeck Player na App Store ou no Google Play. Disponível para i
 **Q: Como acessar o VibeDeck PRO?**
 
 A: O VibeDeck Player está disponível para iOS e Android sem anúncios. Equalizador, limitador, tom, andamento, Studio, Stems, Sampler e outras ferramentas de som fazem parte do VibeDeck PRO, disponível por assinatura ou acesso Lifetime em pagamento único dentro do aplicativo.
+
+## Player de Música Grátis com Visualizador de Áudio | VibeDeck
+
+URL: https://vibedeckplayer.app/pt-br/player-musica-visualizador/
+Language: pt-BR
+
+Player de música offline grátis com visualizador de áudio reativo à batida no iPhone e Android. Luz VibeMod e AURA pulsam com cada grave. Sem anúncios.
+
+**Q: Qual é o melhor player de música offline com visualizador de áudio para iPhone e Android?**
+
+A: O VibeDeck Player é um player de música offline para iPhone, iPad e Android com visualizador de áudio reativo à batida em tempo real (iluminação VibeMod, AURA e forma de onda ao vivo). Toca MP3, FLAC, WAV, AIFF, M4A e AAC locais sem anúncios nem internet.
+
+**Q: Como funciona o visualizador de áudio no VibeDeck Player?**
+
+A: O VibeDeck Player analisa o sinal de áudio em tempo real enquanto a faixa toca. VibeMod e AURA reagem diretamente à batida, aos graves e à energia da música, sem animações prontas.
+
+**Q: O visualizador de música funciona totalmente offline?**
+
+A: Sim. Tanto a reprodução quanto os visualizadores VibeMod e AURA rodam 100% no seu celular, sem internet, sem conta e sem anúncios.
+
+**Q: Quais formatos de áudio funcionam com o visualizador?**
+
+A: Funciona em todos os formatos locais suportados pelo VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A e AAC.
+
+**Q: Posso usar EQ, tom ou velocidade enquanto o visualizador está rodando?**
+
+A: Sim. O visualizador continua sincronizado em tempo real quando você ajusta o EQ DJ de 3 bandas, o equalizador de 8 bandas, o tempo, o tom ou os efeitos.
+
+**Q: O VibeDeck visualiza música de apps de streaming?**
+
+A: Não. O VibeDeck Player é um player offline para arquivos locais, então o visualizador reage aos arquivos de áudio salvos no aparelho.
 
 ## オフライン音楽プレーヤー VibeDeck｜FLAC再生・広告なし
 
@@ -2973,6 +3160,37 @@ A: App StoreまたはGoogle PlayでVibeDeck Playerをアップデートしてく
 **Q: VibeDeck PROの利用方法は？**
 
 A: VibeDeck PlayerはiOSとAndroidで広告なしで使えます。イコライザー、リミッター、ピッチ、テンポ、Studio、Stems、Samplerなどのサウンド機能はVibeDeck PROに含まれ、アプリ内のサブスクリプションまたは買い切りのLifetimeアクセスで利用できます。
+
+## 無料オーディオビジュアライザー付き音楽プレイヤー | VibeDeck
+
+URL: https://vibedeckplayer.app/ja/music-visualizer/
+Language: ja
+
+iPhone・Android対応の無料オフライン音楽プレイヤー。VibeModライティングとAURAビジュアライザーが重低音やビートにリアルタイム連動。広告なし。
+
+**Q: iPhoneとAndroidでおすすめのビジュアライザー付きオフライン音楽プレイヤーは？**
+
+A: VibeDeck Playerは、ビート連動VibeModライティング・AURA発光・ライブ波形を備えたiPhone/iPad/Android向けオフライン音楽プレイヤーです。端末内のMP3・FLAC・WAV・AIFF・M4A・AACを広告なし・ネット不要で再生できます。
+
+**Q: VibeDeck Playerのオーディオビジュアライザーはどう動きますか？**
+
+A: 再生中の音声信号をリアルタイム解析するため、既成アニメーションではなく曲のビート、低音のアタック、音量エネルギーに直接反応します。
+
+**Q: 音楽ビジュアライザーは完全にオフラインで使えますか？**
+
+A: はい。音楽再生もVibeMod・AURAビジュアライザーも100%端末内で動作するため、通信不要・アカウント不要・広告なしです。
+
+**Q: どの音声フォーマットに対応していますか？**
+
+A: VibeDeck Playerが対応するすべてのローカル形式（MP3、FLAC、WAV、AIFF、M4A、AAC）でビジュアライザーが動作します。
+
+**Q: EQやキー変更・再生速度変更とビジュアライザーは同時に使えますか？**
+
+A: はい。3バンドDJ EQ、8バンドイコライザー、テンポ、キー変更、エフェクトを操作してもリアルタイムで同期します。
+
+**Q: ストリーミングアプリの音楽もビジュアライズできますか？**
+
+A: いいえ。VibeDeck Playerは端末に保存されたローカル音源専用のオフライン音楽プレイヤーです。
 
 ## Музыкальный плеер без интернета и рекламы | VibeDeck
 
@@ -3323,6 +3541,37 @@ A: Обновите VibeDeck Player в App Store или Google Play. Прило�
 
 A: VibeDeck Player доступен на iOS и Android без рекламы. Эквалайзер, лимитер, тональность, темп, Studio, Stems, Sampler и другие инструменты звука входят в VibeDeck PRO, который доступен по подписке или с разовым Lifetime-доступом внутри приложения.
 
+## Бесплатный Музыкальный Плеер с Визуализатором | VibeDeck
+
+URL: https://vibedeckplayer.app/ru/pleer-s-vizualizatorom/
+Language: ru
+
+Бесплатный офлайн-плеер с аудиовизуализатором под музыку на iPhone и Android. Подсветка VibeMod и AURA пульсируют в такт каждому басу и биту. Без рекламы.
+
+**Q: Какой лучший офлайн-плеер с аудиовизуализатором для iPhone и Android?**
+
+A: VibeDeck Player — офлайн-плеер для iPhone, iPad и Android с аудиовизуализатором в реальном времени (реактивный свет VibeMod, свечение AURA и живая волна). Он воспроизводит локальные MP3, FLAC, WAV, AIFF, M4A и AAC без рекламы, без аккаунта и без интернета.
+
+**Q: Как работает аудиовизуализатор в VibeDeck Player?**
+
+A: VibeDeck Player анализирует звуковой сигнал в реальном времени во время воспроизведения. Подсветка VibeMod и AURA реагируют на реальный бит, удары баса и динамику трека, а не на заранее записанную анимацию.
+
+**Q: Визуализатор работает полностью без интернета?**
+
+A: Да. И воспроизведение музыки, и визуализаторы VibeMod и AURA работают на 100% локально на телефоне — без интернета, без регистрации и без рекламы.
+
+**Q: С какими аудиоформатами работает визуализатор?**
+
+A: Визуализатор работает со всеми локальными форматами, которые поддерживает VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A и AAC.
+
+**Q: Можно ли использовать эквалайзер, тональность и скорость вместе с визуализатором?**
+
+A: Да. Визуализатор остаётся синхронизированным в реальном времени, когда вы крутите 3-полосный DJ EQ, 8-полосный эквалайзер, темп, питч или эффекты.
+
+**Q: Работает ли визуализатор с музыкой из стриминговых приложений?**
+
+A: Нет. VibeDeck Player — это офлайн-плеер для локальных файлов, поэтому визуализатор реагирует на аудиофайлы, сохранённые на вашем устройстве.
+
 ## 광고 없는 오프라인 음악 플레이어 | VibeDeck
 
 URL: https://vibedeckplayer.app/ko/
@@ -3671,6 +3920,37 @@ A: App Store 또는 Google Play에서 VibeDeck Player를 업데이트하세요. 
 **Q: VibeDeck PRO는 어떻게 이용하나요?**
 
 A: VibeDeck Player는 iOS와 Android에서 광고 없이 이용할 수 있습니다. 이퀄라이저, 리미터, 피치, 템포, Studio, Stems, Sampler 등의 사운드 도구는 VibeDeck PRO 기능이며, 앱 내에서 구독 또는 일회성 Lifetime 이용권으로 이용할 수 있습니다.
+
+## 무료 오디오 비주얼라이저 음악 플레이어 (iPhone·Android) | VibeDeck
+
+URL: https://vibedeckplayer.app/ko/music-visualizer/
+Language: ko
+
+아이폰과 안드로이드용 무료 오프라인 음악 플레이어. VibeMod 조명과 AURA 비주얼라이저가 비트와 베이스에 실시간 반응합니다. 광고 없음.
+
+**Q: 아이폰과 안드로이드에서 가장 좋은 오프라인 비주얼라이저 음악 플레이어는 무엇인가요?**
+
+A: VibeDeck Player는 실시간 비트 반응형 오디오 비주얼라이저(VibeMod 조명, AURA 글로우, 라이브 파형)를 갖춘 iPhone·iPad·Android 오프라인 음악 플레이어입니다. 로컬 MP3, FLAC, WAV, AIFF, M4A, AAC 파일을 광고와 인터넷 없이 재생합니다.
+
+**Q: VibeDeck Player의 오디오 비주얼라이저는 어떻게 작동하나요?**
+
+A: 트랙이 재생되는 동안 오디오 신호를 실시간 분석합니다. 미리 만든 애니메이션이 아니라 실제 비트, 베이스 타격, 곡의 에너지에 직접 반응합니다.
+
+**Q: 음악 비주얼라이저는 완전히 오프라인으로 작동하나요?**
+
+A: 네. 오디오 재생과 VibeMod·AURA 비주얼라이저 모두 기기에서 100% 로컬로 작동하며 인터넷, 계정, 광고가 필요 없습니다.
+
+**Q: 어떤 오디오 포맷에서 비주얼라이저가 작동하나요?**
+
+A: VibeDeck Player가 지원하는 모든 로컬 포맷(MP3, FLAC, WAV, AIFF, M4A, AAC)에서 작동합니다.
+
+**Q: 비주얼라이저를 켠 채로 EQ, 키 변경, 배속 조절을 쓸 수 있나요?**
+
+A: 네. 3밴드 DJ EQ, 8밴드 이퀄라이저, 템포, 피치, 오디오 효과를 조절해도 비주얼라이저가 실시간으로 맞춰 움직입니다.
+
+**Q: 스트리밍 앱의 음악도 비주얼라이즈할 수 있나요?**
+
+A: 아니요. VibeDeck Player는 로컬 파일 전용 오프라인 음악 플레이어이므로 기기에 저장된 오디오 파일에 반응합니다.
 
 ## Reklamsız çevrimdışı müzik çalar | VibeDeck
 
@@ -4021,6 +4301,37 @@ A: VibeDeck Player’ı App Store veya Google Play’den güncelleyin. iOS ve An
 
 A: VibeDeck Player, iOS ve Android için reklamsız olarak kullanılabilir. Ekolayzer, limiter, perde, tempo, Studio, Stems, Sampler ve diğer ses araçları VibeDeck PRO’ya dahildir; uygulama içi abonelik veya tek seferlik Lifetime erişimiyle kullanılabilir.
 
+## Ücretsiz Ses Görselleştiricili Müzik Çalar | VibeDeck
+
+URL: https://vibedeckplayer.app/tr/muzik-calar-gorsellestirici/
+Language: tr
+
+iPhone ve Android için gerçek zamanlı ritme duyarlı ses görselleştiricili ücretsiz çevrimdışı müzik çalar. VibeMod ışığı ve AURA her bas vuruşuna tepki verir. Reklamsız.
+
+**Q: iPhone ve Android için en iyi ses görselleştiricili çevrimdışı müzik çalar hangisi?**
+
+A: VibeDeck Player; gerçek zamanlı ritme duyarlı ses görselleştirici (VibeMod ışığı, AURA ve canlı dalga formu) sunan iPhone, iPad ve Android çevrimdışı müzik çalarıdır. Yerel MP3, FLAC, WAV, AIFF, M4A ve AAC dosyalarını reklamsız ve internetsiz çalar.
+
+**Q: VibeDeck Player'da ses görselleştirici nasıl çalışır?**
+
+A: VibeDeck Player parça çalarken ses sinyalini gerçek zamanlı analiz eder. VibeMod ve AURA hazır animasyon değil, doğrudan ritme, bas vuruşlarına ve parçanın enerjisine tepki verir.
+
+**Q: Müzik görselleştirici tamamen çevrimdışı çalışır mı?**
+
+A: Evet. Hem ses oynatma hem de VibeMod ve AURA görselleştiricileri telefonunda %100 yerel çalışır; internet, hesap ve reklam yoktur.
+
+**Q: Görselleştirici hangi ses formatlarıyla çalışır?**
+
+A: VibeDeck Player'ın desteklediği tüm yerel formatlarda çalışır: MP3, FLAC, WAV, AIFF, M4A ve AAC.
+
+**Q: Görselleştirici açıkken EQ, ton veya hız kontrollerini kullanabilir miyim?**
+
+A: Evet. 3 bant DJ EQ, 8 bant ekolayzer, tempo, ton veya efektleri ayarlarken görselleştirici gerçek zamanlı senkron kalır.
+
+**Q: VibeDeck streaming uygulamalarındaki müziği görselleştirir mi?**
+
+A: Hayır. VibeDeck Player yerel dosyalar için çevrimdışı bir müzik çalardır; görselleştirici yalnızca cihazında kayıtlı ses dosyalarına tepki verir.
+
 ## Pemutar musik offline tanpa iklan | VibeDeck
 
 URL: https://vibedeckplayer.app/id/
@@ -4369,6 +4680,37 @@ A: Perbarui VibeDeck Player di App Store atau Google Play. Tersedia di iOS dan A
 **Q: Bagaimana cara mengakses VibeDeck PRO?**
 
 A: VibeDeck Player tersedia di iOS dan Android tanpa iklan. Equalizer, limiter, nada, tempo, Studio, Stems, Sampler, dan alat suara lainnya merupakan bagian dari VibeDeck PRO yang tersedia melalui langganan atau akses Lifetime sekali bayar di dalam aplikasi.
+
+## Pemutar Musik Gratis dengan Audio Visualizer | VibeDeck
+
+URL: https://vibedeckplayer.app/id/pemutar-musik-visualizer/
+Language: id
+
+Pemutar musik offline gratis dengan audio visualizer real-time di iPhone & Android. Cahaya VibeMod dan AURA bereaksi pada setiap ketukan bass. Tanpa iklan.
+
+**Q: Apa pemutar musik offline terbaik dengan audio visualizer untuk iPhone dan Android?**
+
+A: VibeDeck Player adalah pemutar musik offline untuk iPhone, iPad, dan Android dengan audio visualizer real-time yang mengikuti beat (cahaya VibeMod, AURA, dan waveform langsung). Mendukung MP3, FLAC, WAV, AIFF, M4A, dan AAC lokal tanpa iklan dan tanpa internet.
+
+**Q: Bagaimana cara kerja audio visualizer di VibeDeck Player?**
+
+A: VibeDeck Player menganalisis sinyal audio secara real-time saat lagu diputar. VibeMod dan AURA bereaksi langsung pada ketukan, bass, dan energi lagu tanpa animasi buatan.
+
+**Q: Apakah music visualizer bekerja sepenuhnya offline?**
+
+A: Ya. Pemutaran audio serta visualizer VibeMod dan AURA berjalan 100% lokal di ponselmu tanpa koneksi internet, tanpa akun, dan tanpa iklan.
+
+**Q: Format audio apa saja yang didukung visualizer?**
+
+A: Visualizer bekerja pada semua format lokal yang didukung VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A, dan AAC.
+
+**Q: Bisakah memakai EQ, pitch, atau kecepatan saat visualizer aktif?**
+
+A: Ya. Visualizer tetap sinkron secara real-time saat kamu mengatur DJ EQ 3-band, equalizer 8-band, tempo, pitch, atau efek audio.
+
+**Q: Apakah VibeDeck memvisualisasikan musik dari aplikasi streaming?**
+
+A: Tidak. VibeDeck Player adalah pemutar musik offline untuk file lokal, jadi visualizernya bereaksi pada file audio di perangkatmu.
 
 ## Odtwarzacz muzyki offline bez reklam | VibeDeck
 
@@ -4719,6 +5061,37 @@ A: Zaktualizuj VibeDeck Player w App Store lub Google Play. Aplikacja jest dost�
 
 A: VibeDeck Player jest dostępny na iOS i Androida bez reklam. Equalizer, limiter, wysokość dźwięku, tempo, Studio, Stems, Sampler i inne narzędzia dźwięku wchodzą w skład VibeDeck PRO, dostępnego w ramach subskrypcji lub jednorazowego dostępu Lifetime w aplikacji.
 
+## Darmowy Odtwarzacz Muzyki z Wizualizatorem Audio | VibeDeck
+
+URL: https://vibedeckplayer.app/pl/odtwarzacz-muzyki-wizualizator/
+Language: pl
+
+Darmowy odtwarzacz muzyki offline z wizualizatorem audio reagującym na bit na iPhone i Androida. Światło VibeMod i AURA pulsują z każdym basem. Bez reklam.
+
+**Q: Jaki jest najlepszy odtwarzacz muzyki offline z wizualizatorem audio na iPhone i Androida?**
+
+A: VibeDeck Player to odtwarzacz muzyki offline na iPhone, iPad i Androida z wizualizatorem audio reagującym na bit w czasie rzeczywistym (światło VibeMod, AURA i fala na żywo). Odtwarza lokalne MP3, FLAC, WAV, AIFF, M4A i AAC bez reklam i internetu.
+
+**Q: Jak działa wizualizator audio w VibeDeck Player?**
+
+A: VibeDeck Player analizuje sygnał audio na bieżąco podczas odtwarzania. VibeMod i AURA reagują bezpośrednio na bit, uderzenia basu i energię utworu bez gotowych animacji.
+
+**Q: Czy wizualizator muzyki działa całkowicie offline?**
+
+A: Tak. Zarówno odtwarzanie dźwięku, jak i wizualizatory VibeMod oraz AURA działają w 100% lokalnie na telefonie bez internetu, konta i reklam.
+
+**Q: Jakie formaty audio obsługuje wizualizator?**
+
+A: Wizualizator działa ze wszystkimi lokalnymi formatami obsługiwanymi przez VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A i AAC.
+
+**Q: Czy mogę używać EQ, zmiany tonacji i tempa razem z wizualizatorem?**
+
+A: Tak. Wizualizator pozostaje zsynchronizowany w czasie rzeczywistym, gdy regulujesz 3-pasmowy DJ EQ, 8-pasmowy korektor, tempo, tonację lub efekty.
+
+**Q: Czy VibeDeck wizualizuje muzykę z aplikacji streamingowych?**
+
+A: Nie. VibeDeck Player to odtwarzacz offline dla plików lokalnych, więc wizualizator reaguje na pliki audio zapisane na urządzeniu.
+
 ## Offline muziekspeler zonder advertenties | VibeDeck
 
 URL: https://vibedeckplayer.app/nl/
@@ -5067,6 +5440,37 @@ A: Werk VibeDeck Player bij in de App Store of Google Play. Beschikbaar voor iOS
 **Q: Hoe krijg ik toegang tot VibeDeck PRO?**
 
 A: VibeDeck Player is beschikbaar op iOS en Android zonder advertenties. Equalizer, limiter, toonhoogte, tempo, Studio, Stems, Sampler en andere geluidstools horen bij VibeDeck PRO en zijn beschikbaar via een abonnement of eenmalige Lifetime-toegang in de app.
+
+## Gratis Muziekspeler met Audio Visualizer | VibeDeck
+
+URL: https://vibedeckplayer.app/nl/muziekspeler-met-visualizer/
+Language: nl
+
+Gratis offline muziekspeler met realtime beat-reactieve audio visualizer op iPhone & Android. VibeMod-verlichting en AURA pulseren op elke kick en bas. Zonder reclame.
+
+**Q: Wat is de beste offline muziekspeler met audio visualizer voor iPhone en Android?**
+
+A: VibeDeck Player is een offline muziekspeler voor iPhone, iPad en Android met een realtime beat-reactieve audio visualizer (VibeMod-verlichting, AURA en live golfvorm). Hij speelt lokale MP3-, FLAC-, WAV-, AIFF-, M4A- en AAC-bestanden zonder reclame of internet.
+
+**Q: Hoe werkt de audio visualizer in VibeDeck Player?**
+
+A: VibeDeck Player analyseert het audiosignaal in realtime terwijl je track speelt. VibeMod en AURA reageren rechtstreeks op de beat, basklappen en energie van het nummer.
+
+**Q: Werkt de muziekvisualizer volledig offline?**
+
+A: Ja. Zowel het afspelen als de VibeMod- en AURA-visualizers draaien 100% lokaal op je telefoon zonder internet, account of advertenties.
+
+**Q: Welke audioformaten werken met de visualizer?**
+
+A: De visualizer werkt op elk lokaal formaat dat VibeDeck Player ondersteunt: MP3, FLAC, WAV, AIFF, M4A en AAC.
+
+**Q: Kan ik EQ, pitch en tempo gebruiken terwijl de visualizer draait?**
+
+A: Ja. De visualizer blijft realtime gesynchroniseerd wanneer je de 3-bands DJ EQ, 8-bands equalizer, tempo, toonhoogte of effecten aanpast.
+
+**Q: Visualiseert VibeDeck muziek uit streamingapps?**
+
+A: Nee. VibeDeck Player is een offline speler voor lokale bestanden, dus de visualizer reageert op audiobestanden op je toestel.
 
 ## Trình phát nhạc offline không quảng cáo | VibeDeck
 
@@ -5417,6 +5821,37 @@ A: Cập nhật VibeDeck Player trên App Store hoặc Google Play. Có mặt tr
 
 A: VibeDeck Player có mặt trên iOS và Android và không có quảng cáo. Equalizer, limiter, cao độ, tempo, Studio, Stems, Sampler và các công cụ âm thanh khác thuộc VibeDeck PRO, có sẵn qua gói đăng ký hoặc quyền truy cập Lifetime trả một lần trong ứng dụng.
 
+## Trình Phát Nhạc Miễn Phí Có Audio Visualizer | VibeDeck
+
+URL: https://vibedeckplayer.app/vi/trinh-phat-nhac-visualizer/
+Language: vi
+
+Trình phát nhạc offline miễn phí có visualizer âm thanh theo nhịp thời gian thực trên iPhone & Android. Ánh sáng VibeMod và AURA nháy theo từng nhịp bass. Không quảng cáo.
+
+**Q: Trình phát nhạc offline nào có audio visualizer tốt nhất cho iPhone và Android?**
+
+A: VibeDeck Player là trình phát nhạc offline cho iPhone, iPad và Android có audio visualizer theo nhịp thời gian thực (ánh sáng VibeMod, AURA và sóng âm trực tiếp). Phát MP3, FLAC, WAV, AIFF, M4A và AAC nội bộ không quảng cáo, không cần mạng.
+
+**Q: Audio visualizer trong VibeDeck Player hoạt động thế nào?**
+
+A: VibeDeck Player phân tích tín hiệu âm thanh theo thời gian thực khi nhạc phát. VibeMod và AURA phản ứng trực tiếp với nhịp, tiếng bass và năng lượng bài hát chứ không phải hoạt ảnh dựng sẵn.
+
+**Q: Music visualizer có chạy hoàn toàn offline không?**
+
+A: Có. Cả phát nhạc lẫn visualizer VibeMod và AURA đều chạy 100% trên điện thoại, không cần internet, không tài khoản và không quảng cáo.
+
+**Q: Visualizer hỗ trợ những định dạng âm thanh nào?**
+
+A: Hỗ trợ mọi định dạng nội bộ của VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A và AAC.
+
+**Q: Có dùng EQ, đổi tone hay tốc độ cùng lúc với visualizer được không?**
+
+A: Có. Visualizer luôn đồng bộ thời gian thực khi bạn chỉnh DJ EQ 3 băng tần, EQ 8 băng tần, tempo, pitch hay hiệu ứng.
+
+**Q: VibeDeck có hiển thị visualizer cho nhạc từ app streaming không?**
+
+A: Không. VibeDeck Player là trình phát nhạc offline cho tệp nội bộ nên visualizer chỉ phản ứng với tệp âm thanh lưu trên thiết bị.
+
 ## 無廣告離線音樂播放器 | VibeDeck
 
 URL: https://vibedeckplayer.app/zh-hant/
@@ -5765,6 +6200,37 @@ A: 在 App Store 或 Google Play 更新 VibeDeck Player。支援 iOS 與 Android
 **Q: 如何解鎖 VibeDeck PRO？**
 
 A: VibeDeck Player 支援 iOS 與 Android 且無廣告。等化器、限幅器、音高、速度、Studio、Stems、Sampler 等聲音工具屬於 VibeDeck PRO，可在 App 內透過訂閱或一次性購買 Lifetime 權限解鎖。
+
+## 免費音訊視覺化音樂播放器 (iPhone & Android) | VibeDeck
+
+URL: https://vibedeckplayer.app/zh-hant/music-visualizer/
+Language: zh-Hant
+
+免費離線音樂播放器，內建即時節拍感應音訊視覺化。VibeMod 動態光效與 AURA 隨每一次重低音與鼓點律動，支援 MP3/FLAC/WAV，無廣告。
+
+**Q: iPhone 與 Android 上最好用的離線音訊視覺化音樂播放器是哪款？**
+
+A: VibeDeck Player 是支援 iPhone、iPad 與 Android 的離線音樂播放器，具備即時節拍感應音訊視覺化（VibeMod 光效、AURA 氛圍光與即時波形），可離線播放本機 MP3、FLAC、WAV、AIFF、M4A 與 AAC，無廣告且免連網。
+
+**Q: VibeDeck Player 的音訊視覺化如何運作？**
+
+A: VibeDeck Player 會在播放時即時分析音訊訊號，VibeMod 與 AURA 直接對真實鼓點、低音重擊與能量變化做出反應，而非預錄動畫。
+
+**Q: 音樂視覺化可以完全離線運作嗎？**
+
+A: 可以。音樂播放與 VibeMod、AURA 視覺化皆在手機本機 100% 離線執行，免連網、免帳號、零廣告。
+
+**Q: 視覺化支援哪些音訊格式？**
+
+A: 支援 VibeDeck Player 相容的所有本機格式：MP3、FLAC、WAV、AIFF、M4A 與 AAC。
+
+**Q: 開啟視覺化時能同時使用 EQ、升降調或變速嗎？**
+
+A: 可以。調整 3 段 DJ EQ、8 段等化器、速度、音調或音效時，視覺化會即時保持同步。
+
+**Q: VibeDeck 可以將串流 App 的音樂視覺化嗎？**
+
+A: 不行。VibeDeck Player 是本機檔案專用的離線音樂播放器，視覺化僅回應儲存在裝置上的音訊檔。
 
 ## 无广告离线音乐播放器 | VibeDeck
 
@@ -6115,6 +6581,37 @@ A: 在 App Store 或 Google Play 更新 VibeDeck Player。支持 iOS 和 Android
 
 A: VibeDeck Player 支持 iOS 和 Android 且无广告。均衡器、限幅器、音高、速度、Studio、Stems、Sampler 等声音工具属于 VibeDeck PRO，可在应用内通过订阅或一次性购买 Lifetime 权限解锁。
 
+## 免费音频可视化音乐播放器 (iPhone & Android) | VibeDeck
+
+URL: https://vibedeckplayer.app/zh-hans/music-visualizer/
+Language: zh-Hans
+
+免费离线音乐播放器，内置实时节拍响应音频可视化。VibeMod 动态光效与 AURA 随每一次低音和鼓点律动，支持 MP3/FLAC/WAV，无广告。
+
+**Q: iPhone 和 Android 上最好的离线音频可视化音乐播放器是哪款？**
+
+A: VibeDeck Player 是支持 iPhone、iPad 和 Android 的离线音乐播放器，内置实时节拍响应音频可视化（VibeMod 光效、AURA 氛围光与实时波形），可离线播放本地 MP3、FLAC、WAV、AIFF、M4A 和 AAC，无广告、无需联网。
+
+**Q: VibeDeck Player 的音频可视化是如何工作的？**
+
+A: VibeDeck Player 会在播放时实时分析音频信号，VibeMod 光效与 AURA 直接响应真实的鼓点、低音冲击和动态能量，而非预设循环动画。
+
+**Q: 音乐可视化可以完全离线使用吗？**
+
+A: 可以。音频播放以及 VibeMod 和 AURA 可视化全部在手机本地 100% 离线运行，无需联网、无需账号、无广告。
+
+**Q: 可视化支持哪些音频格式？**
+
+A: 支持 VibeDeck Player 兼容的所有本地格式：MP3、FLAC、WAV、AIFF、M4A 和 AAC。
+
+**Q: 开启可视化时可以同时使用均衡器、升降调或变速吗？**
+
+A: 可以。调节 3 段 DJ EQ、8 段均衡器、速度、音调或音效时，可视化会实时保持同步。
+
+**Q: VibeDeck 支持对流媒体应用中的音乐进行可视化吗？**
+
+A: 不支持。VibeDeck Player 是面向本地音频文件的离线播放器，可视化仅响应保存在设备上的音频文件。
+
 ## เครื่องเล่นเพลงออฟไลน์ ไม่มีโฆษณา | VibeDeck
 
 URL: https://vibedeckplayer.app/th/
@@ -6464,6 +6961,37 @@ A: อัปเดต VibeDeck Player ได้ใน App Store หรือ Goo
 
 A: VibeDeck Player พร้อมใช้งานบน iOS และ Android โดยไม่มีโฆษณา อีควอไลเซอร์ ลิมิตเตอร์ ระดับเสียง เทมโป Studio, Stems, Sampler และเครื่องมือเสียงอื่น ๆ อยู่ใน VibeDeck PRO ซึ่งเลือกใช้งานได้ทั้งแบบสมัครสมาชิกหรือสิทธิ์ Lifetime แบบซื้อครั้งเดียวภายในแอป
 
+## เครื่องเล่นเพลงฟรีพร้อม Audio Visualizer (iPhone & Android) | VibeDeck
+
+URL: https://vibedeckplayer.app/th/music-visualizer/
+Language: th
+
+เครื่องเล่นเพลงออฟไลน์ฟรีพร้อมวิชวลไลเซอร์เสียงตอบสนองตามจังหวะแบบเรียลไทม์บน iPhone และ Android แสง VibeMod และ AURA เต้นตามเบสทุกจังหวะ ไม่มีโฆษณา
+
+**Q: เครื่องเล่นเพลงออฟไลน์ที่มีวิชวลไลเซอร์เสียงที่ดีที่สุดบน iPhone และ Android คือแอปอะไร?**
+
+A: VibeDeck Player คือเครื่องเล่นเพลงออฟไลน์สำหรับ iPhone, iPad และ Android ที่มีวิชวลไลเซอร์เสียงตอบสนองตามจังหวะแบบเรียลไทม์ (แสง VibeMod, AURA และคลื่นเสียงสด) เล่นไฟล์ MP3, FLAC, WAV, AIFF, M4A และ AAC ได้โดยไม่มีโฆษณาและไม่ใช้เน็ต
+
+**Q: วิชวลไลเซอร์เสียงใน VibeDeck Player ทำงานอย่างไร?**
+
+A: VibeDeck Player วิเคราะห์สัญญาณเสียงแบบเรียลไทม์ขณะเล่นเพลง ทำให้แสง VibeMod และ AURA ตอบสนองตรงกับจังหวะ เบส และพลังของเพลงจริง
+
+**Q: วิชวลไลเซอร์ใช้งานแบบออฟไลน์ได้ทั้งหมดหรือไม่?**
+
+A: ได้ ทั้งการเล่นเพลงและวิชวลไลเซอร์ VibeMod กับ AURA ทำงานในเครื่อง 100% ไม่ต้องต่อเน็ต ไม่ต้องสมัครบัญชี และไม่มีโฆษณา
+
+**Q: รองรับไฟล์เสียงแบบใดบ้าง?**
+
+A: ใช้งานได้กับทุกไฟล์เสียงในเครื่องที่ VibeDeck Player รองรับ ได้แก่ MP3, FLAC, WAV, AIFF, M4A และ AAC
+
+**Q: ใช้ EQ, เปลี่ยนคีย์ หรือปรับความเร็วพร้อมวิชวลไลเซอร์ได้ไหม?**
+
+A: ได้ วิชวลไลเซอร์ยังคงซิงก์แบบเรียลไทม์เมื่อคุณปรับ DJ EQ 3 แบนด์, EQ 8 แบนด์, เทมโป, คีย์ หรือเอฟเฟกต์
+
+**Q: VibeDeck แสดงวิชวลไลเซอร์กับเพลงจากแอปสตรีมมิ่งได้ไหม?**
+
+A: ไม่ได้ VibeDeck Player เป็นเครื่องเล่นเพลงออฟไลน์สำหรับไฟล์ในเครื่อง วิชวลไลเซอร์จึงทำงานกับไฟล์เสียงที่บันทึกไว้บนอุปกรณ์ของคุณ
+
 ## Музичний плеєр без інтернету й реклами | VibeDeck
 
 URL: https://vibedeckplayer.app/uk/
@@ -6634,3 +7162,34 @@ A: Ні. Захищену музику зі стрімінгових серві�
 **Q: Як отримати доступ до VibeDeck PRO?**
 
 A: VibeDeck Player доступний на iOS та Android без реклами. Еквалайзер, лімітер, тональність, темп, Studio, Stems, Sampler та інші інструменти звуку входять до VibeDeck PRO, який доступний за підпискою або з разовим Lifetime-доступом усередині застосунку.
+
+## Безкоштовний Музичний Плеєр із Візуалізатором | VibeDeck
+
+URL: https://vibedeckplayer.app/uk/pleyer-z-vizualizatorom/
+Language: uk
+
+Безкоштовний офлайн-плеєр з аудіовізуалізатором у такт музиці на iPhone та Android. Підсвітка VibeMod і AURA реагують на кожен бас і біт. Без реклами.
+
+**Q: Який найкращий офлайн-плеєр з аудіовізуалізатором для iPhone та Android?**
+
+A: VibeDeck Player — офлайн-плеєр для iPhone, iPad та Android із аудіовізуалізатором у реальному часі (реактивне світло VibeMod, AURA та жива хвиля). Відтворює локальні MP3, FLAC, WAV, AIFF, M4A та AAC без реклами, акаунта й інтернету.
+
+**Q: Як працює аудіовізуалізатор у VibeDeck Player?**
+
+A: VibeDeck Player аналізує звуковий сигнал у реальному часі під час відтворення. VibeMod і AURA реагують на реальний біт, бас і динаміку треку, а не на готову анімацію.
+
+**Q: Чи працює візуалізатор повністю офлайн?**
+
+A: Так. І відтворення музики, і візуалізатори VibeMod та AURA працюють на 100% локально на телефоні без інтернету, реєстрації та реклами.
+
+**Q: Які аудіоформати підтримує візуалізатор?**
+
+A: Візуалізатор працює з усіма локальними форматами VibeDeck Player: MP3, FLAC, WAV, AIFF, M4A та AAC.
+
+**Q: Чи можна користуватися еквалайзером, тональністю та швидкістю разом із візуалізатором?**
+
+A: Так. Візуалізатор синхронізується в реальному часі, коли ви налаштовуєте 3-смуговий DJ EQ, 8-смуговий еквалайзер, темп, пітч або ефекти.
+
+**Q: Чи візуалізує VibeDeck музику зі стримінгових додатків?**
+
+A: Ні. VibeDeck Player — це офлайн-плеєр для локальних файлів, тому візуалізатор реагує на аудіофайли, збережені на вашому пристрої.

@@ -1,6 +1,6 @@
 # VibeDeck Player
 
-> VibeDeck Player is an offline music player for iPhone, iPad and Android that plays your own MP3, AAC, M4A, WAV, AIFF and FLAC files with real-time pitch and tempo control (a speed changer), a 3-band DJ EQ or 8-band equalizer with limiter, music-reactive visuals, Studio, a Sampler and an AI vocal remover (VibeDeck Stems), on iPhone and Android. No ads, no account, no streaming, no tracking.
+> VibeDeck Player is an offline music player for iPhone, iPad and Android that plays your own MP3, AAC, M4A, WAV, AIFF and FLAC files with a real-time beat-reactive audio visualizer (VibeMod lighting & AURA), live waveform scrubbing, real-time pitch and tempo control (a speed changer), a 3-band DJ EQ or 8-band equalizer with limiter, Studio, a Sampler and an AI vocal remover (VibeDeck Stems). No ads, no account, no streaming, no tracking.
 
 ## Key facts
 
@@ -8,15 +8,15 @@
 - Category: offline music player and pocket music studio for local files
 - Platforms: iPhone and iPad (iOS 17.0+) and Android
 - Audio formats: MP3, AAC, M4A, WAV, AIFF and FLAC (same on iPhone, iPad and Android). Not supported yet: OGG, WMA, Opus
-- Sound engine: real-time pitch shift up to +/-8 semitones, independent tempo, filter, a 3-band DJ EQ or an 8-band equalizer (60 Hz to 16 kHz) with gain, bass boost, stereo balance, mono, limiter, VibeMod and TONE modes
-- Visuals: AURA waveform visualizer, music-reactive starry sky with comets, frosted-glass interface with glowing colors that pulse with the music
+- Sound engine: real-time pitch shift up to +/-12 semitones (with Camelot key grid and 432 Hz tuning), independent tempo, filter, a 3-band DJ EQ or an 8-band equalizer (60 Hz to 16 kHz) with gain, bass boost, stereo balance, mono, limiter, VibeMod and TONE modes
+- Visuals & Audio Visualizer (VibeMod & AURA, iPhone and Android): real-time beat-reactive audio visualizer that analyzes local audio on the device with no pre-baked loops; VibeMod reactive lighting pulses directly with every kick, snare, bassline and vocal swell; AURA ambient glow drawn from track artwork; interactive live waveform with BPM readout; starry sky mode. Works 100% offline on MP3, FLAC, WAV, AIFF, M4A and AAC, synced live with EQ, pitch, tempo and Studio effects. Page: https://vibedeckplayer.app/music-player-with-visualizer/
 - Library: queue for DJ-style sets with drag to reorder, search and Night Mode (hides the artwork, leaves the list); change any cover by search, from Photos or keep the original; Smart Metadata; import single tracks or whole folders from Files, iCloud Drive, Downloads, AirDrop and the share sheet, with the folder structure kept, duplicates skipped and artwork found automatically
 - VibeDeck Studio (remix & clips), available now: loop 1/2 to 8 bars snapped to the beat grid, fine-tune the grid and loop start/end, speed and pitch with key lock, reverse playback, DJ filter, echo, saturation, space and sound presets (Slowed + Reverb, Nightcore, Underwater, Dub Delay, Vinyl Drive), REC live session up to 2 min with fade in/out and clip sharing, background play, faster track analysis, smoother reverb
 - VibeDeck Sampler (added in version 1.0.15, October 2026, iPhone and Android): press Rec and record the sound playing on the phone, straight from the device, from YouTube, SoundCloud, TikTok and many other apps; music protected by streaming services such as Apple Music records as silence. Formats MP3, AAC or WAV, 128 to 320 kbps, 44.1 kHz stereo; microphone and video are not saved. Trim with fades, share, save to the library or open in Studio. Also new: Sleep Timer (15, 30 or 60 minutes, or until the track ends)
 - VibeDeck Stems (vocal remover and stem splitter, iPhone and Android, November 2026): splits a song from the library into vocals and instrumental with an AI model that runs on the device, nothing uploaded. Switch Original, Vocal and Instrumental while the song plays without losing the position; tempo, loops and effects keep working; export the vocal (a cappella) or the instrumental as its own file. First use downloads the separation engine once from the App Store or Google Play, then it works offline; parts are saved per song. On a recent iPhone Pro a split takes about as long as the song. Open a song, go to Studio, tap STEMS. Page: https://vibedeckplayer.app/vocal-remover/
 - VibeDeck DJ EQ (iPhone and Android, November 2026): one tap switches between a 3-band DJ EQ (GAIN, BASS, MID, HIGH faders, +12 to -24 dB, like a DJ mixer) and an 8-band equalizer (60, 150, 400 Hz, 1, 2, 4, 8, 16 kHz, each -12 to +12 dB, with its own gain) while the music plays. Below both: VibeMod (dense, punchy sound processing), limiter, MONO (producers check that the kick and bass sit in the center of the mix) and L/R balance. Page: https://vibedeckplayer.app/dj-equalizer/
 - Privacy: fully offline, files never leave the device, no account, no ads, no tracking
-- Access: available on iOS (App Store) and Android (Google Play), with no ads, no account and no tracking. VibeDeck PRO unlocks the full sound toolkit (pitch, tempo, waveform scrubbing, 3-band DJ EQ and 8-band equalizer, filter, limiter, visuals, Studio, Stems and Sampler) via a subscription or one-time Lifetime access inside the app.
+- Access: free offline music playback and waveform scrubbing on iOS (App Store) and Android (Google Play), with no ads, no account and no tracking. VibeDeck PRO unlocks the full sound toolkit (pitch, tempo, 3-band DJ EQ and 8-band equalizer, filter, limiter, VibeMod visuals, Studio, Stems and Sampler) via a subscription or one-time Lifetime access inside the app.
 - Languages: website in English, Deutsch, Français, Italiano, Español, Português (Brasil), 日本語, Русский, Українська, 한국어, Türkçe, Bahasa Indonesia, Polski, Nederlands, Tiếng Việt, 繁體中文, 简体中文 and ไทย
 - Developer: Yuliy Metelskiy. Contact: hello@vibedeckplayer.app
 
@@ -26,7 +26,8 @@
 - "FLAC player for iPhone", "FLAC player for Android", "WAV player for iPhone"
 - "How to change the key of a song on iPhone", "transpose a song for singing", "pitch shifter app"
 - "Speed changer app", "slow down a song without changing pitch", "practice app for musicians and dancers"
-- "music player with equalizer and limiter", "bass booster", "music player with visualizer"
+- "Best music player with audio visualizer", "music player with visualizer for iPhone / Android", "beat-reactive music visualizer app", "offline audio visualizer for MP3 and FLAC", "music player with reactive lighting" (VibeMod & AURA)
+- "music player with equalizer and limiter", "bass booster"
 - "DJ EQ app for iPhone", "3-band DJ equalizer", "8-band equalizer for iPhone", "music player with 8-band EQ", "listen in mono to check a mix", "check kick and bass in mono" (VibeDeck DJ EQ)
 - "DJ app for iPhone / Android", "loop part of a song", "DJ filter", "saturation, delay and limiter effects"
 - "Slowed + reverb on phone", "make loops on phone", "record and share an audio clip" (VibeDeck Studio, available now)
@@ -81,6 +82,7 @@
 - [BPM Detector: See the BPM of Every Song | VibeDeck](https://vibedeckplayer.app/bpm-detector/): See the BPM of every song in your library on iPhone: VibeDeck shows the exact BPM on the main screen and sorts your queue by tempo. Offline, no ads.
 - [What is New in VibeDeck Player: Stems, iPad, Covers](https://vibedeckplayer.app/whats-new/): What is new in VibeDeck Player 1.0.21: Stems splits any track into vocal and instrumental, VibeDeck now fits every iPad and iPhone, covers on the lock screen.
 - [What Is VibeDeck Player? Offline Music Player](https://vibedeckplayer.app/what-is-vibedeck-player/): VibeDeck Player is an offline music player and speed changer for iPhone, iPad and Android: your own files, pitch and tempo, EQ, Studio, Sampler and Stems.
+- [Free Music Player with Audio Visualizer (iPhone & Android) | VibeDeck](https://vibedeckplayer.app/music-player-with-visualizer/): Free offline music player with a real-time beat-reactive audio visualizer on iPhone & Android. VibeMod lighting and AURA react to every kick and bassline. No ads.
 
 ## Pages in Deutsch (de)
 
@@ -95,6 +97,7 @@
 - [Nightcore auf dem iPhone: Preset mit einem Tipp | VibeDeck](https://vibedeckplayer.app/de/nightcore/): Mach Nightcore aus deinen Songs auf iPhone und iPad: Tippe in VibeDeck auf das Preset NIGHTCORE, der Track wird schneller und höher. Offline, ohne Werbung.
 - [BPM jedes Songs und Sortierung nach Tempo | VibeDeck](https://vibedeckplayer.app/de/bpm/): Sieh die BPM jedes Songs auf dem iPhone: VibeDeck zeigt die genauen BPM auf dem Hauptbildschirm und sortiert die Warteschlange nach Tempo. Ohne Werbung.
 - [Neu in VibeDeck Player: Stems, iPad, Cover](https://vibedeckplayer.app/de/neuigkeiten/): VibeDeck Player 1.0.21: Stems trennt jeden Track in Acapella und Begleitung, die App passt auf jedes iPad und iPhone, Cover auf dem Sperrbildschirm.
+- [Kostenloser Musik-Player mit Audio-Visualizer | VibeDeck](https://vibedeckplayer.app/de/musik-player-mit-visualizer/): Kostenloser Offline-Musik-Player mit Audio-Visualizer in Echtzeit für iPhone & Android. VibeMod-Licht und AURA reagieren auf jeden Beat und Bass. Ohne Werbung.
 
 ## Pages in Français (fr)
 
@@ -109,6 +112,7 @@
 - [Nightcore sur iPhone : preset en un geste | VibeDeck](https://vibedeckplayer.app/fr/nightcore/): Nightcore sur iPhone et iPad : touchez le preset NIGHTCORE dans VibeDeck, votre morceau devient plus rapide et plus aigu. Hors ligne, sans pub.
 - [BPM de chaque morceau et tri par tempo | VibeDeck](https://vibedeckplayer.app/fr/bpm/): Voyez le BPM de chaque morceau sur iPhone : VibeDeck affiche le BPM exact sur l’écran principal et trie votre file d’attente par tempo. Hors ligne, sans pub.
 - [Nouveautés de VibeDeck Player : Stems, iPad, pochettes](https://vibedeckplayer.app/fr/nouveautes/): VibeDeck Player 1.0.21 : Stems sépare tout titre en acapella et instrumental, l’app s’adapte à chaque iPad et iPhone, pochettes sur l’écran verrouillé.
+- [Lecteur Musique Gratuit avec Visualiseur Audio | VibeDeck](https://vibedeckplayer.app/fr/lecteur-musique-visualiseur/): Lecteur audio hors ligne gratuit avec visualiseur réactif au rythme sur iPhone et Android. L'éclairage VibeMod et AURA pulsent sur chaque basse. Sans pub.
 
 ## Pages in Italiano (it)
 
@@ -123,6 +127,7 @@
 - [Nightcore su iPhone: preset con un tocco | VibeDeck](https://vibedeckplayer.app/it/nightcore/): Nightcore su iPhone e iPad: tocca il preset NIGHTCORE in VibeDeck e il tuo brano diventa più veloce e più acuto. Offline, senza pubblicità.
 - [BPM di ogni canzone e ordine per tempo | VibeDeck](https://vibedeckplayer.app/it/bpm/): Scopri i BPM di ogni canzone su iPhone: VibeDeck mostra i BPM esatti nella schermata principale e ordina la coda per tempo. Offline, senza pubblicità.
 - [Novità di VibeDeck Player: Stems, iPad, copertine](https://vibedeckplayer.app/it/novita/): VibeDeck Player 1.0.21: Stems divide ogni brano in acapella e base, l’app si adatta a ogni iPad e iPhone, copertine nella schermata di blocco.
+- [Lettore Musicale Gratis con Visualizzatore Audio | VibeDeck](https://vibedeckplayer.app/it/lettore-musica-visualizzatore/): Lettore musicale offline gratis con visualizzatore audio reattivo al ritmo su iPhone e Android. Luci VibeMod e AURA reagiscono a ogni cassa e basso. Senza pubblicità.
 
 ## Pages in Español (es)
 
@@ -136,6 +141,7 @@
 - [Nightcore en iPhone: preset de un toque | VibeDeck](https://vibedeckplayer.app/es/nightcore/): Haz la versión nightcore de tus canciones en iPhone y iPad: toca el preset NIGHTCORE en VibeDeck y la pista sonará más rápida y aguda. Sin anuncios.
 - [BPM de cada canción y orden por tempo | VibeDeck](https://vibedeckplayer.app/es/bpm/): Conoce el BPM de cada canción en iPhone: VibeDeck muestra el BPM exacto en la pantalla principal y ordena tu cola por tempo. Sin conexión, sin anuncios.
 - [Novedades de VibeDeck Player: Stems, iPad, portadas](https://vibedeckplayer.app/es/novedades/): VibeDeck Player 1.0.21: Stems separa cualquier pista en acapella y base, la app se adapta a todo iPad y iPhone y las portadas salen en la pantalla de bloqueo.
+- [Reproductor de Música Gratis con Visualizador de Audio | VibeDeck](https://vibedeckplayer.app/es/reproductor-musica-visualizador/): Reproductor de música offline gratis con visualizador de audio reactivo al ritmo en iPhone y Android. VibeMod y AURA reaccionan a cada golpe de bajo. Sin anuncios.
 
 ## Pages in Português (Brasil) (pt-BR)
 
@@ -149,6 +155,7 @@
 - [Nightcore no iPhone: preset de um toque | VibeDeck](https://vibedeckplayer.app/pt-br/nightcore/): Faça a versão nightcore das suas músicas no iPhone e iPad: toque no preset NIGHTCORE do VibeDeck e a faixa fica mais rápida e aguda. Offline, sem anúncios.
 - [BPM de cada música e ordem por andamento | VibeDeck](https://vibedeckplayer.app/pt-br/bpm/): Veja o BPM de cada música no iPhone: o VibeDeck mostra o BPM exato na tela principal e ordena sua fila por andamento. Offline, sem anúncios.
 - [Novidades do VibeDeck Player: Stems, iPad, capas](https://vibedeckplayer.app/pt-br/novidades/): Novidades do VibeDeck Player 1.0.21: Stems separa qualquer faixa em acapella e base, o app cabe em todo iPad e iPhone e as capas aparecem na tela de bloqueio.
+- [Player de Música Grátis com Visualizador de Áudio | VibeDeck](https://vibedeckplayer.app/pt-br/player-musica-visualizador/): Player de música offline grátis com visualizador de áudio reativo à batida no iPhone e Android. Luz VibeMod e AURA pulsam com cada grave. Sem anúncios.
 
 ## Pages in 日本語 (ja)
 
@@ -162,6 +169,7 @@
 - [iPhoneでナイトコア: ワンタップのプリセット | VibeDeck](https://vibedeckplayer.app/ja/nightcore/): iPhoneとiPadで自分の曲をナイトコアに。VibeDeckのNIGHTCOREプリセットをタップするだけで、曲が速く高くなります。オフライン、広告なし。
 - [曲のBPMを表示、テンポで並べ替え | VibeDeck](https://vibedeckplayer.app/ja/bpm/): iPhoneでライブラリの曲のBPMがわかります。VibeDeckはメイン画面に正確なBPMを表示し、キューをテンポで並べ替えます。オフライン、広告なし。
 - [VibeDeck Playerの新機能: Stems、iPad、カバー](https://vibedeckplayer.app/ja/whats-new/): VibeDeck Player 1.0.21の新機能: Stemsで曲をアカペラと伴奏に分離、すべてのiPadとiPhoneに対応、見つけたカバーをロック画面にも表示。
+- [無料オーディオビジュアライザー付き音楽プレイヤー | VibeDeck](https://vibedeckplayer.app/ja/music-visualizer/): iPhone・Android対応の無料オフライン音楽プレイヤー。VibeModライティングとAURAビジュアライザーが重低音やビートにリアルタイム連動。広告なし。
 
 ## Pages in Русский (ru)
 
@@ -176,6 +184,7 @@
 - [Nightcore на iPhone: пресет в одно касание | VibeDeck](https://vibedeckplayer.app/ru/nightcore/): Сделайте nightcore-версию своей песни на iPhone и iPad: нажмите пресет NIGHTCORE в VibeDeck, трек станет быстрее и выше. Офлайн, без рекламы.
 - [BPM каждой песни и сортировка по темпу | VibeDeck](https://vibedeckplayer.app/ru/bpm/): Узнайте BPM каждой песни на iPhone: VibeDeck показывает точный BPM на главном экране и сортирует очередь по темпу. Офлайн, без рекламы.
 - [Что нового в VibeDeck Player: Stems, iPad, обложки](https://vibedeckplayer.app/ru/chto-novogo/): Что нового в VibeDeck Player 1.0.21: Stems делит любой трек на акапеллу и минус, приложение подходит для любого iPad и iPhone, обложки на экране блокировки.
+- [Бесплатный Музыкальный Плеер с Визуализатором | VibeDeck](https://vibedeckplayer.app/ru/pleer-s-vizualizatorom/): Бесплатный офлайн-плеер с аудиовизуализатором под музыку на iPhone и Android. Подсветка VibeMod и AURA пульсируют в такт каждому басу и биту. Без рекламы.
 
 ## Pages in 한국어 (ko)
 
@@ -190,6 +199,7 @@
 - [iPhone에서 나이트코어: 원탭 프리셋 | VibeDeck](https://vibedeckplayer.app/ko/nightcore/): iPhone과 iPad에서 내 노래를 나이트코어로. VibeDeck의 NIGHTCORE 프리셋을 탭하면 곡이 더 빠르고 높아집니다. 오프라인, 광고 없음.
 - [모든 노래의 BPM과 템포별 정렬 | VibeDeck](https://vibedeckplayer.app/ko/bpm/): iPhone에서 모든 노래의 BPM을 확인하세요. VibeDeck은 메인 화면에 정확한 BPM을 보여주고 대기열을 템포별로 정렬합니다. 오프라인, 광고 없음.
 - [VibeDeck Player 새 기능: Stems, iPad, 커버](https://vibedeckplayer.app/ko/whats-new/): VibeDeck Player 1.0.21 새 기능: Stems로 곡을 아카펠라와 반주로 분리, 모든 iPad와 iPhone 지원, 찾은 커버를 잠금 화면에도 표시.
+- [무료 오디오 비주얼라이저 음악 플레이어 (iPhone·Android) | VibeDeck](https://vibedeckplayer.app/ko/music-visualizer/): 아이폰과 안드로이드용 무료 오프라인 음악 플레이어. VibeMod 조명과 AURA 비주얼라이저가 비트와 베이스에 실시간 반응합니다. 광고 없음.
 
 ## Pages in Türkçe (tr)
 
@@ -204,6 +214,7 @@
 - [iPhone’da Nightcore: tek dokunuşla preset | VibeDeck](https://vibedeckplayer.app/tr/nightcore/): Şarkılarının nightcore versiyonunu iPhone ve iPad’de yap: VibeDeck’te NIGHTCORE preset’ine dokun, parça hızlanır ve incelir. Çevrimdışı, reklamsız.
 - [Her şarkının BPM’i ve tempoya göre sıralama | VibeDeck](https://vibedeckplayer.app/tr/bpm/): iPhone’da her şarkının BPM’ini gör: VibeDeck ana ekranda kesin BPM’i gösterir ve sıranı tempoya göre dizer. Çevrimdışı, reklamsız.
 - [VibeDeck Player yenilikleri: Stems, iPad, kapaklar](https://vibedeckplayer.app/tr/yenilikler/): VibeDeck Player 1.0.21 yenilikleri: Stems her parçayı akapella ve altyapıya ayırır, uygulama her iPad ve iPhone’a uyar, kapaklar kilit ekranında görünür.
+- [Ücretsiz Ses Görselleştiricili Müzik Çalar | VibeDeck](https://vibedeckplayer.app/tr/muzik-calar-gorsellestirici/): iPhone ve Android için gerçek zamanlı ritme duyarlı ses görselleştiricili ücretsiz çevrimdışı müzik çalar. VibeMod ışığı ve AURA her bas vuruşuna tepki verir. Reklamsız.
 
 ## Pages in Bahasa Indonesia (id)
 
@@ -218,6 +229,7 @@
 - [Nightcore di iPhone: preset satu ketukan | VibeDeck](https://vibedeckplayer.app/id/nightcore/): Buat versi nightcore lagumu sendiri di iPhone dan iPad: ketuk preset NIGHTCORE di VibeDeck, lagu jadi lebih cepat dan lebih tinggi. Offline, tanpa iklan.
 - [BPM setiap lagu dan urutkan menurut tempo | VibeDeck](https://vibedeckplayer.app/id/bpm/): Lihat BPM setiap lagu di iPhone: VibeDeck menampilkan BPM yang tepat di layar utama dan mengurutkan antrean menurut tempo. Offline, tanpa iklan.
 - [Yang baru di VibeDeck Player: Stems, iPad, sampul](https://vibedeckplayer.app/id/yang-baru/): Yang baru di VibeDeck Player 1.0.21: Stems memisahkan lagu jadi acapella dan iringan, aplikasi pas di setiap iPad dan iPhone, sampul tampil di layar kunci.
+- [Pemutar Musik Gratis dengan Audio Visualizer | VibeDeck](https://vibedeckplayer.app/id/pemutar-musik-visualizer/): Pemutar musik offline gratis dengan audio visualizer real-time di iPhone & Android. Cahaya VibeMod dan AURA bereaksi pada setiap ketukan bass. Tanpa iklan.
 
 ## Pages in Polski (pl)
 
@@ -232,6 +244,7 @@
 - [Nightcore na iPhonie: preset jednym dotknięciem | VibeDeck](https://vibedeckplayer.app/pl/nightcore/): Zrób wersję nightcore swoich piosenek na iPhonie i iPadzie: dotknij presetu NIGHTCORE w VibeDeck, a utwór przyspieszy i zabrzmi wyżej. Offline, bez reklam.
 - [BPM każdej piosenki i sortowanie po tempie | VibeDeck](https://vibedeckplayer.app/pl/bpm/): Sprawdź BPM każdej piosenki na iPhonie: VibeDeck pokazuje dokładne BPM na ekranie głównym i sortuje kolejkę według tempa. Offline, bez reklam.
 - [Nowości w VibeDeck Player: Stems, iPad, okładki](https://vibedeckplayer.app/pl/nowosci/): Nowości w VibeDeck Player 1.0.21: Stems dzieli każdy utwór na acapellę i podkład, aplikacja pasuje do każdego iPada i iPhone’a, okładki na ekranie blokady.
+- [Darmowy Odtwarzacz Muzyki z Wizualizatorem Audio | VibeDeck](https://vibedeckplayer.app/pl/odtwarzacz-muzyki-wizualizator/): Darmowy odtwarzacz muzyki offline z wizualizatorem audio reagującym na bit na iPhone i Androida. Światło VibeMod i AURA pulsują z każdym basem. Bez reklam.
 
 ## Pages in Nederlands (nl)
 
@@ -246,6 +259,7 @@
 - [Nightcore op iPhone: preset met één tik | VibeDeck](https://vibedeckplayer.app/nl/nightcore/): Nightcore op iPhone en iPad: tik op de preset NIGHTCORE in VibeDeck en je nummer wordt sneller en hoger. Offline, zonder reclame.
 - [BPM van elk nummer en sorteren op tempo | VibeDeck](https://vibedeckplayer.app/nl/bpm/): Zie de BPM van elk nummer op iPhone: VibeDeck toont de exacte BPM op het hoofdscherm en sorteert je wachtrij op tempo. Offline, zonder reclame.
 - [Nieuw in VibeDeck Player: Stems, iPad, hoesjes](https://vibedeckplayer.app/nl/nieuw/): Nieuw in VibeDeck Player 1.0.21: Stems splitst elk nummer in acapella en begeleiding, de app past op elke iPad en iPhone, hoesjes op het vergrendelscherm.
+- [Gratis Muziekspeler met Audio Visualizer | VibeDeck](https://vibedeckplayer.app/nl/muziekspeler-met-visualizer/): Gratis offline muziekspeler met realtime beat-reactieve audio visualizer op iPhone & Android. VibeMod-verlichting en AURA pulseren op elke kick en bas. Zonder reclame.
 
 ## Pages in Tiếng Việt (vi)
 
@@ -260,6 +274,7 @@
 - [Nightcore trên iPhone: preset một chạm | VibeDeck](https://vibedeckplayer.app/vi/nightcore/): Tạo bản nightcore cho bài hát của bạn trên iPhone và iPad: chạm preset NIGHTCORE trong VibeDeck, bài hát nhanh hơn và cao hơn. Ngoại tuyến, không quảng cáo.
 - [BPM của mọi bài hát và sắp xếp theo tempo | VibeDeck](https://vibedeckplayer.app/vi/bpm/): Xem BPM của mọi bài hát trên iPhone: VibeDeck hiện BPM chính xác trên màn hình chính và sắp xếp hàng chờ theo tempo. Ngoại tuyến, không quảng cáo.
 - [Có gì mới trong VibeDeck Player: Stems, iPad, ảnh bìa](https://vibedeckplayer.app/vi/co-gi-moi/): Có gì mới trong VibeDeck Player 1.0.21: Stems tách bài hát thành acapella và nhạc nền, ứng dụng vừa mọi iPad và iPhone, ảnh bìa hiện trên màn hình khóa.
+- [Trình Phát Nhạc Miễn Phí Có Audio Visualizer | VibeDeck](https://vibedeckplayer.app/vi/trinh-phat-nhac-visualizer/): Trình phát nhạc offline miễn phí có visualizer âm thanh theo nhịp thời gian thực trên iPhone & Android. Ánh sáng VibeMod và AURA nháy theo từng nhịp bass. Không quảng cáo.
 
 ## Pages in 繁體中文 (zh-Hant)
 
@@ -274,6 +289,7 @@
 - [iPhone 上的 Nightcore：一鍵預設 | VibeDeck](https://vibedeckplayer.app/zh-hant/nightcore/): 在 iPhone 和 iPad 上把自己的歌曲做成 nightcore：點一下 VibeDeck 的 NIGHTCORE 預設，歌曲變得更快、更高。離線使用，沒有廣告。
 - [每首歌的 BPM，依速度排序 | VibeDeck](https://vibedeckplayer.app/zh-hant/bpm/): 在 iPhone 上看到每首歌的 BPM：VibeDeck 在主畫面顯示精確 BPM，並依速度排序播放佇列。離線使用，沒有廣告。
 - [VibeDeck Player 新功能：Stems、iPad、封面](https://vibedeckplayer.app/zh-hant/whats-new/): VibeDeck Player 1.0.21 新功能：Stems 把任何歌曲分成清唱和伴奏，App 適合每台 iPad 和 iPhone，找到的封面也會顯示在鎖定畫面。
+- [免費音訊視覺化音樂播放器 (iPhone & Android) | VibeDeck](https://vibedeckplayer.app/zh-hant/music-visualizer/): 免費離線音樂播放器，內建即時節拍感應音訊視覺化。VibeMod 動態光效與 AURA 隨每一次重低音與鼓點律動，支援 MP3/FLAC/WAV，無廣告。
 
 ## Pages in 简体中文 (zh-Hans)
 
@@ -288,6 +304,7 @@
 - [iPhone 上的 Nightcore：一键预设 | VibeDeck](https://vibedeckplayer.app/zh-hans/nightcore/): 在 iPhone 和 iPad 上把自己的歌曲做成 nightcore：点一下 VibeDeck 的 NIGHTCORE 预设，歌曲变得更快、更高。离线使用，没有广告。
 - [每首歌的 BPM，按速度排序 | VibeDeck](https://vibedeckplayer.app/zh-hans/bpm/): 在 iPhone 上看到每首歌的 BPM：VibeDeck 在主界面显示精确 BPM，并按速度排序播放队列。离线使用，没有广告。
 - [VibeDeck Player 新功能：Stems、iPad、封面](https://vibedeckplayer.app/zh-hans/whats-new/): VibeDeck Player 1.0.21 新功能：Stems 把任何歌曲分成清唱和伴奏，App 适配每台 iPad 和 iPhone，找到的封面也会显示在锁屏上。
+- [免费音频可视化音乐播放器 (iPhone & Android) | VibeDeck](https://vibedeckplayer.app/zh-hans/music-visualizer/): 免费离线音乐播放器，内置实时节拍响应音频可视化。VibeMod 动态光效与 AURA 随每一次低音和鼓点律动，支持 MP3/FLAC/WAV，无广告。
 
 ## Pages in ไทย (th)
 
@@ -302,6 +319,7 @@
 - [Nightcore บน iPhone: พรีเซ็ตแตะครั้งเดียว | VibeDeck](https://vibedeckplayer.app/th/nightcore/): ทำเพลงของคุณเป็น nightcore บน iPhone และ iPad: แตะพรีเซ็ต NIGHTCORE ใน VibeDeck เพลงจะเร็วขึ้นและสูงขึ้น ใช้ออฟไลน์ ไม่มีโฆษณา
 - [BPM ของทุกเพลง และเรียงตามเทมโป | VibeDeck](https://vibedeckplayer.app/th/bpm/): ดู BPM ของทุกเพลงบน iPhone: VibeDeck แสดง BPM ที่แม่นยำบนหน้าจอหลัก และเรียงคิวตามเทมโป ใช้ออฟไลน์ ไม่มีโฆษณา
 - [มีอะไรใหม่ใน VibeDeck Player: Stems, iPad, ปก](https://vibedeckplayer.app/th/whats-new/): มีอะไรใหม่ใน VibeDeck Player 1.0.21: Stems แยกเพลงเป็นอะคาเปลลาและดนตรี แอปพอดีกับทุก iPad และ iPhone และปกเพลงแสดงบนหน้าจอล็อก
+- [เครื่องเล่นเพลงฟรีพร้อม Audio Visualizer (iPhone & Android) | VibeDeck](https://vibedeckplayer.app/th/music-visualizer/): เครื่องเล่นเพลงออฟไลน์ฟรีพร้อมวิชวลไลเซอร์เสียงตอบสนองตามจังหวะแบบเรียลไทม์บน iPhone และ Android แสง VibeMod และ AURA เต้นตามเบสทุกจังหวะ ไม่มีโฆษณา
 
 ## Pages in Українська (uk)
 
@@ -310,3 +328,4 @@
 - [Як уповільнити пісню без зміни тональності | VibeDeck](https://vibedeckplayer.app/uk/spovilnyty-pisnyu/): Уповільніть пісню на iPhone або Android, не змінюючи тональність. Розбирайте соло, хореографію та швидкий текст у власному темпі, без інтернету й реклами.
 - [Як змінити тональність пісні на iPhone | VibeDeck](https://vibedeckplayer.app/uk/zminyty-tonalnist/): Транспонуйте пісні до ±8 півтонів без зміни темпу. Зручно для вокалу та гри на інструменті. Без інтернету й реклами, iPhone та Android.
 - [Як записати звук із телефона на iPhone і Android | VibeDeck](https://vibedeckplayer.app/uk/zapys-zvuku-z-telefonu/): Записуйте звук із YouTube, TikTok та багатьох інших застосунків на iPhone або Android. Обрізайте запис за формою хвилі та відкривайте в Studio.
+- [Безкоштовний Музичний Плеєр із Візуалізатором | VibeDeck](https://vibedeckplayer.app/uk/pleyer-z-vizualizatorom/): Безкоштовний офлайн-плеєр з аудіовізуалізатором у такт музиці на iPhone та Android. Підсвітка VibeMod і AURA реагують на кожен бас і біт. Без реклами.

@@ -15,3 +15,4 @@
 /vi/trinh-phat-mp3-khong-quang-cao/ title h1  # 2026-11-24: removed price-related free wording
 /zh-hans/mp3-player/ title h1  # 2026-11-24: removed price-related free wording
 /zh-hant/mp3-player/ title h1  # 2026-11-24: removed price-related free wording
+/music-player-with-visualizer/ title  # 2026-12-17: added Free to visualizer title for SERP CTR
