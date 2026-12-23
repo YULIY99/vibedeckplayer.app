@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Prune vibedeckplayer.app indexable footprint to 12 core pages.
+"""Prune vibedeckplayer.app indexable footprint to 13 core pages.
 
-- 12 allowlisted pages: <meta name="robots" content="index, follow"> + clean reciprocal hreflang (live pairs only)
-- All other HTML pages (incl. 14 languages, weak feature pages, privacy/terms/support):
+- 13 allowlisted pages: <meta name="robots" content="index, follow"> + clean reciprocal hreflang (live pairs only)
+- All other HTML pages (incl. 13 languages, weak feature pages, privacy/terms/support):
   <meta name="robots" content="noindex, follow">, self-referencing canonical preserved, hreflang removed
-- sitemap.xml: strictly the 12 allowlisted URLs with matching live reciprocal xhtml:link alternates
+- sitemap.xml: strictly the 13 allowlisted URLs with matching live reciprocal xhtml:link alternates
 - robots.txt: untouched (Allow: / so Googlebot can crawl and observe noindex)
 """
 import os
@@ -28,6 +28,7 @@ ALLOWLIST = [
     ("es/grabar-audio-interno/index.html", f"{SITE}/es/grabar-audio-interno/", "0.8"),
     ("ja/index.html", f"{SITE}/ja/", "0.9"),
     ("ja/key-henkou-app/index.html", f"{SITE}/ja/key-henkou-app/", "0.8"),
+    ("uk/index.html", f"{SITE}/uk/", "0.9"),
 ]
 
 ALLOW_SET = {rel: url for rel, url, _ in ALLOWLIST}
@@ -37,6 +38,7 @@ HOME_HREFLANGS = [
     ("fr", f"{SITE}/fr/"),
     ("es", f"{SITE}/es/"),
     ("ja", f"{SITE}/ja/"),
+    ("uk", f"{SITE}/uk/"),
     ("x-default", f"{SITE}/"),
 ]
 
@@ -52,6 +54,7 @@ HREFLANG_GROUPS = {
     "fr/index.html": HOME_HREFLANGS,
     "es/index.html": HOME_HREFLANGS,
     "ja/index.html": HOME_HREFLANGS,
+    "uk/index.html": HOME_HREFLANGS,
     "mp3-player-no-ads/index.html": NO_ADS_HREFLANGS,
     "fr/lecteur-mp3-sans-pub/index.html": NO_ADS_HREFLANGS,
     "es/reproductor-mp3-sin-anuncios/index.html": NO_ADS_HREFLANGS,
@@ -143,7 +146,8 @@ def write_sitemap() -> None:
         if rel in HREFLANG_GROUPS:
             for lang, href in HREFLANG_GROUPS[rel]:
                 lines.append(f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{href}" />')
-        lines.append(f"    <lastmod>{LASTMOD}</lastmod>")
+        lastmod = "2026-12-23" if rel == "uk/index.html" else LASTMOD
+        lines.append(f"    <lastmod>{lastmod}</lastmod>")
         lines.append(f"    <priority>{prio}</priority>")
         lines.append("  </url>")
     lines.append("</urlset>")
@@ -210,7 +214,7 @@ def audit(html_files: list[str]) -> None:
         for e in errors[:30]:
             print("  -", e)
         sys.exit(1)
-    print("ALL CHECKS PASSED (0 errors, 12 live URLs, 219 noindex/follow pages, 100% self-canonicals, clean reciprocal hreflang).")
+    print("ALL CHECKS PASSED (0 errors, 13 live URLs, 218 noindex/follow pages, 100% self-canonicals, clean reciprocal hreflang).")
 
 
 def main() -> None:
