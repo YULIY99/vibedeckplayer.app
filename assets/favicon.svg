@@ -11,6 +11,6 @@
   </defs>
   <rect width="64" height="64" rx="14" fill="url(#bg)"/>
   <path d="M13 18a4.5 4.5 0 0 1 8.4-2.2L32 37.5 42.6 15.8A4.5 4.5 0 0 1 51 19.7L36.2 49.5a4.7 4.7 0 0 1-8.4 0L13 19.7A4.5 4.5 0 0 1 13 18Z" fill="url(#vgrad)"/>
-  <path d="M10 27c6 1 10 3.2 13.5 3.2 2.2 0 3.2-3.5 4.6-3.5s2.2 5.2 3.8 5.2 2.5-5.6 4.1-5.6c1.8 0 3.2 4.1 6.8 4.1 4.5 0 9.5-2.6 11.2-5.4" fill="none" stroke="#8ff1ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11 22l1.2 3.2 3.2 1.2-3.2 1.2L11 30.8l-1.2-3.2-3.2-1.2 3.2-1.2Z" fill="#e6fbff"/>
+  <path d="M9 28.5c12 4.5 25 5.2 40-1.5" fill="none" stroke="#8ff1ff" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M10.5 22.5l1.6 4.2 4.2 1.6-4.2 1.6-1.6 4.2-1.6-4.2-4.2-1.6 4.2-1.6Z" fill="#e6fbff"/>
 </svg>
