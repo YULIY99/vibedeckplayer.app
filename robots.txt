@@ -1,4 +1,6 @@
 # AI assistants and search engines are welcome to read and cite this site.
+# llms.txt: https://vibedeckplayer.app/llms.txt
+# llms-full.txt: https://vibedeckplayer.app/llms-full.txt
 User-agent: Googlebot
 Allow: /
 
@@ -98,7 +100,49 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-User-agent: Kangaroo Bot
+User-agent: KangarooBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+User-agent: BraveBot
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: PanguBot
+Allow: /
+
+User-agent: cohere-training-data-crawler
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Webzio-Extended
+Allow: /
+
+User-agent: omgili
+Allow: /
+
+User-agent: omgilibot
+Allow: /
+
+User-agent: Sogou
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: xAI
 Allow: /
 
 User-agent: Diffbot

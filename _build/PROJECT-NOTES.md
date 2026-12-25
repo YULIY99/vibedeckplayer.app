@@ -10,9 +10,10 @@
 - Папка `_build` на сайт не попадает (там скрипты и заметки)
 
 ## Кабинеты
-- Google Search Console: аккаунт **Highroller Boys** (`highrollerboy@gmail.com`, в браузере `/u/1/` — отдельный аккаунт для сайта и SEO, НЕ аккаунт Google Play Console), ресурс https://vibedeckplayer.app/
-- Bing Webmaster Tools: тот же аккаунт, там же второй сайт (речь в текст)
-- Product Hunt: producthunt.com/products/vibedeck-2 (описание устарело, обновить)
+- **Chrome `highrollerboy@gmail.com` (`/u/1/`):** Google Search Console (`https://vibedeckplayer.app/`), **Bing Webmaster Tools** (`Jask 2026`, проверено `25.12.2026`: `151` в индексе, `0` ошибок, `13` бэклинков, sitemap `Success` `13` URL просканирован `24.12`, `30` кликов / `695` показов за 3 мес; там же второй сайт — речь в текст), **SaaSHub** (`saashub.com/vibedeckplayer-app`, `Officially verified`, найдена старая иконка и устаревший текст), почта `hello@vibedeckplayer.app`
+- **Chrome `yuliymetelskiy@gmail.com`:** Google Play Console, уведомления об отзывах, **AlternativeTo** (`Yuliy-Metelskiy` — `alternativeto.net/software/vibedeck/`, обновлено `25.12.2026`: новая иконка с дугой, честное описание и теги `Vocal Remover Support` / `tempo` / `FLAC`, убран `No Tracking`, добавлены `moises.ai` + `Doppler`, `7 alternatives`, модератору отправлена просьба сменить имя на `VibeDeck Player`)
+- **Отдельный аккаунт `spliceonelove@gmail.com`:** `spinradar.net` (заморожен, не смешивать)
+- Product Hunt: `producthunt.com/products/vibedeck-2` (обновлено `25.12.2026`: имя `VibeDeck Player`, новая иконка с дугой, честное описание 454/500 без `live stems`/`Camelot`; стоит `noindex, nofollow`; черновик `VibeDeck 2.0` ждёт релиза 2 DJ-дек и белой темы)
 - Threads: @vibedeck.studio. Reddit и старый Threads заблокированы
 - Пароли сюда не записывать, только в менеджер паролей
 
@@ -92,6 +93,19 @@
    - Настоящее падение позиций — только на `/music-player-pitch-tempo/` (`6.5 → 36.8`) и `/es/` (`8.2 → 14.8`, ES-запросы за 24ч `56–82`).
 2. **Возврат `/uk/` (`12 → 13` страниц):** обновлены `_build/prune_index.py`, `uk/index.html` (`index, follow` + self-canonical + `hreflang`), взаимный `hreflang` на `en/fr/es/ja/uk` главных и `sitemap.xml` (`13` URL).
 3. **Разбор ролика Edward Sturm E1264 (`20.12.2026`):** Core Update шёл `2–18.12` (+ спам-апдейт `8–9.12`); следующий Core Update официально назначен на **январь 2027** (фокус: реальная свежесть + сложные многочастные запросы). Правило: не менять даты без реальной правки текста, не трогать индекс 2–4 недели после возврата `/uk/`.
+
+## Что сделано 24.12.2026 (llms.txt + Google Feedback + iOS `1.0.35 (63)` с показом звёзд и ASO на 13 языков)
+1. **Сайт `vibedeckplayer.app` (`43f8e54`):** обновлены `_build/llms_header.md`, `llms.txt` (`10 156` симв.) и `llms-full.txt` (`27 927` симв.) — только `13/13` живых URL, исправлены факты (`Muffled`, `1 beat to 16 bars`, `±8` / `±12`). В Google Search Console отправлен отзыв с хэштегом `#December2026CoreUpdate` и скриншотом обвала.
+2. **iOS `1.0.35 (63)` (ветка `release/ios-1.0.35-62`, коммит `6da2e1f`, загружен в App Store Connect):**
+   - Добавлен `ReviewPromptManager` (`AppStore.requestReview`) для **всех** (бесплатных и PRO): **3-й запуск + 45 сек реальной музыки** (не мешает paywall/импорту/Stems, кулдаун 120 дней) + бонус после сохранения сэмпла в Sampler.
+   - В сборке `1.0.35 (63)` 2 DJ-деки скрыты флагом (`gate DJ Decks`), новая иконка подтверждена.
+   - **App Store Connect (черновик, НЕ отправлено на проверку):** билд `62` заменён на **`63`**, залиты и сохранены **13/13 локалей** (`en-US`, `en-GB`, `es-MX`, `es-ES`, `ja`, `fr-FR`, `de-DE`, `pt-BR`, `it`, `ko`, `tr`, `ru`, `zh-Hant`) с честным указанием английского интерфейса, лимита 10 треков для новых бесплатных юзеров, `Mono`/баланс бесплатны, `Stems` `474 MB` + платный экспорт, `0` дублей и `0` пересечений `en-US`/`es-MX`.
+3. **Outreach:** готовы проверенные по коду Android `1.0.51` тексты для 4PDA, XDA, SaaSHub + чек-лист обновления AlternativeTo и Product Hunt (`outreach_posts_verified.md` в артефактах сессии).
+4. **YouTube Studio (`@vibedeckplayer`, канал `UCI39ETJSRawZ1S4O6tcX-dQ`):**
+   - Удалены все 26 старых крипто-тегов канала (`327/500`), сохранены 22 музыкальных ключевых слова (`400/500`). «Не для детей» подтверждено.
+   - `Загрузка видео`: чисто (без `OnChain Guru`), категория по умолчанию **`Музыка`**.
+   - `Настройка канала`: обновлено описание (893 симв., без крипто-хвостов), сохранена существующая ссылка App Store с кампанией `ct=YouTube`, Google Play, добавлен `Website` (`https://vibedeckplayer.app`), опубликовано.
+   - Ролик `4tesgrJfWWg` (`VibeDeck Player Cosmos`): категория `Люди и блоги → Музыка`, теги `0 → 216/500`, сохранено (описание пока короткое — только `VibeDeck Player`, есть неблокирующая заявка по авторским правам на трек).
 
 ## Главные скрипты (в `_build`)
 - `prune_index.py`: чистка и аудит 12-страничного индекса, `noindex`, `hreflang` и `sitemap.xml`
